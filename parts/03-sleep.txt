@@ -1,0 +1,94 @@
+# sleep | Sleep | Sleep: the nightly shutdown | Sleep | body
+Every day this body will want to lie down and lose consciousness for about a third of the time. It looks like a design fault. It is the opposite. During sleep the brain files memories, the body repairs tissue and the emotions of the day are turned down. Nothing else you do gives so much for so little effort.
+%% What it does: Repair, memory, mood, appetite and immunity.
+%% Normal operation: Adults 7 hours or more, teenagers 8 to 10, at about the same times each day.
+%% Upkeep: Fixed wake time, daylight in the morning, dark and cool at night, caffeine only early.
+%% Warning signs: Loud snoring with pauses, falling asleep while driving, three bad nights a week for three months.
+
+## sl-two | twoprocess wide | Two clocks decide when you sleep
+Sleepiness has two sources, and they work independently. The first is __sleep pressure__. From the moment you wake, a chemical called adenosine builds up, and it drains only while you sleep. The second is your __body clock__, a daily rhythm of about 24 hours that is set mainly by light.
+You feel sleepy when the pressure is high and the clock says night. You can be exhausted and unable to sleep, because one is high and the other isn't. That is what jet lag and shift work are.
+Move the bedtime, the wake time and a nap in the model, and add a coffee. The coffee doesn't remove the pressure. It covers the gauge.
+- To fall asleep faster: Build more pressure. Get up at a fixed time, move during the day, skip the late nap.
+- To shift your clock: Bright light soon after waking moves it earlier. Bright light late at night moves it later.
+- To sleep deeper: Dark, quiet and cool, with no alcohol. A drink makes you drowsy and then breaks up the night.
+~ The wake time is the lever, not the bedtime. | You can't force yourself to fall asleep, but you can choose when to get up and when to see daylight.
+@ The two-process model of sleep regulation | https://pubmed.ncbi.nlm.nih.gov/26762182/
+@ About sleep, CDC | https://cdc.gov/sleep/about/
+? What if I'm tired all day and awake at midnight? | Your clock has drifted late. Keep one wake time every day for two weeks, get outside in the first hour, dim the lights two hours before bed.
+? What if I work night shifts? | Keep the same pattern on days off as far as you can, sleep in a very dark room, and use bright light in the first half of the shift only.
+? What if I nap? | Keep it to about 20 minutes and before mid-afternoon. A long late nap spends the pressure that you need at night.
+= Sleep pressure | The growing need for sleep that builds with every waking hour.
+= Adenosine | A substance that collects in the brain while you are awake and makes you sleepy.
+= Circadian rhythm | The body's daily cycle of about 24 hours, set mainly by light.
+= Jet lag | A body clock that still runs on another time zone.
+
+## sl-debt | sleepdebt | The debt that you can't feel
+In a well-known laboratory study, healthy adults spent two weeks in bed for 4, 6 or 8 hours a night. The 6 hour group got steadily worse on attention tests, until they performed like people who had been awake for one or two nights. They reported feeling only slightly sleepy.
+That is the trap. The instrument that measures the damage is the one that is damaged. When someone says "I'm fine on five hours", you are hearing a report from a tired brain.
+Set the hours in the demo and compare the two lines: how you perform and how you feel.
+~ After a week of short nights, "I feel fine" is no longer evidence. | Tiredness becomes the new normal. There is nothing to compare it with.
+^ gt-over
+@ Sleep restriction study, Penn, 2003 | https://www.sciencedaily.com/releases/2003/03/030314071202.htm
+? What if I sleep in at the weekend? | It helps a little and it moves your clock, so Monday hurts. An extra hour is fine. Four extra hours are a small jet lag every week.
+? What if I really am one of the people who need less? | They exist and they are rare. Test it on a holiday: no alarm for ten days. The length you settle at is your need.
+? What if I have one terrible night? | Don't worry about it. Sleep the next night at the normal time. One bad night does little. The worry about it does more.
+!w Never drive sleepy. Opening a window or playing music doesn't help. Stop, and nap or swap drivers.
+= Sleep debt | The difference between the sleep you need and the sleep you get, added up over days.
+= Microsleep | A few seconds of sleep that you don't notice, deadly at a steering wheel.
+
+## sl-stages | stages flip | What happens while you are gone
+Sleep isn't one state. The brain runs through cycles of about 90 minutes. Early in the night they contain more __deep sleep__, when the body repairs and memories of facts are filed. Toward morning they contain more __REM sleep__, when most vivid dreams happen and emotional memories are worked through.
+This explains a practical detail. If you cut the night short at the end, you mostly lose REM. If you go to bed very late, you squeeze the deep part. Either way you don't lose an even slice of everything.
+Move the alarm in the demo and see what falls off.
+~ The last two hours are not optional extras. | They look like laziness from the outside, and they hold much of the dream sleep.
+? What if I wake up in the night? | Everybody does, several times, and usually forgets it. If you are awake for more than about 20 minutes, get up, sit in dim light, and go back when you are sleepy.
+? What if I have nightmares? | Now and then is normal. If the same one keeps coming, write it down in daylight, give it a new ending and rehearse that. If it follows something terrible, get help.
+? What if I remember no dreams? | You still have them. People remember dreams mainly when they wake in the middle of one.
+= Deep sleep | The stage in which the body repairs itself and is hardest to wake.
+= REM sleep | The stage with rapid eye movements and most vivid dreams.
+= Sleep cycle | One round through the stages, roughly 90 minutes.
+
+## sl-caffeine | caffeine | Caffeine: a loan against tonight
+Caffeine sits in the places where adenosine would report, so the brain doesn't hear how tired it is. Half of it is typically still in you about five hours later, and that time varies a lot from person to person. An afternoon cup is therefore partly a midnight cup.
+For most adults the US food agency cites 400 mg a day as an amount not generally linked to bad effects. Pregnant people, people with some heart conditions and anyone on certain medicines need a lower limit from their doctor. Children and teenagers shouldn't use energy drinks.
+Place your cups on the day and read what is left at bedtime.
+| Drink, about 350 ml unless noted | Caffeine |
+| Brewed coffee | 113 to 247 mg |
+| Black tea | about 71 mg |
+| Green tea | about 37 mg |
+| Cola and similar | 23 to 83 mg |
+| Energy drink | 41 to 246 mg |
+!w Pure caffeine powder can kill. Less than half a teaspoon is a toxic dose. Never buy it.
+~ Count the tea, the cola and the headache tablet too. | Humans count coffee and forget the rest.
+@ Caffeine, US Food and Drug Administration | https://www.fda.gov/consumers/consumer-updates/spilling-beans-how-much-caffeine-too-much
+? What if I get a headache without coffee? | That is withdrawal. Cut down by a quarter every few days, and it mostly disappears.
+? What if caffeine doesn't affect my sleep? | You may fall asleep and still sleep more lightly. Try two weeks with none after noon and compare how you feel at 10 in the morning.
+? What if I need energy at 4 PM? | Walk outside for ten minutes, drink water, eat something with protein. If you need it every day, look at the night.
+= Half-life | The time it takes for half of a substance to leave the body.
+= Caffeine | A stimulant that blocks the signal of tiredness.
+
+## sl-fix | sleepfix wide | Fixing bad nights
+Most bad sleep isn't an illness. It is a clock without a fixed point, a bed that has become an office, and worry about sleeping. Those three can be repaired without pills.
+!! Reset your sleep in two weeks
+1. Choose one wake time that you can keep on all seven days.
+2. Get outside within an hour of waking, for at least ten minutes.
+3. Stop caffeine at noon and alcohol in the evening.
+4. Put a line through the last hour of the day: dim light, no work, no arguments, phone in another room.
+5. Go to bed only when you are sleepy, not when you are only bored.
+6. If you lie awake, get up. Read something dull in dim light. Return when your eyes close.
+7. Keep the bed for sleep and sex. Not for email.
+8. Write tomorrow's worries on paper, each with one next step, two hours before bed.
+| What you notice | Likely cause | First move |
+| Can't fall asleep | Late clock, late light, late caffeine, a racing mind | Steps 1, 2 and 8 |
+| Wake at 3 AM | Alcohol, stress, a hot room, a full bladder | No alcohol, cooler room, less to drink late |
+| Sleep long, still tired | Broken sleep, snoring, low mood, low iron or thyroid | See a doctor |
+| Snore and stop breathing | Sleep apnoea | See a doctor. It is common and treatable |
+| Legs won't stay still | Restless legs, sometimes low iron | See a doctor |
+~ For long-lasting insomnia, the treatment to ask for first is a talking and training method called CBT-I. | A pill sounds faster. The method takes weeks and then keeps working.
+? What if I have tried everything? | If it has been three nights a week for three months, that is insomnia, and it has a proper treatment. Ask a doctor for CBT-I.
+? What if a baby or a sick parent wakes me? | You can't follow the rules, so protect the total. Sleep in shifts, nap when they nap, and drop everything that isn't necessary for a while.
+? What if my mind starts planning the moment I lie down? | It is the first quiet moment of your day. Give it another one: ten minutes with paper after dinner.
+= Insomnia | Trouble sleeping at least three nights a week for three months, with bad effects by day.
+= CBT-I | Cognitive behavioural therapy for insomnia: a set of habits and thinking tools that retrain sleep.
+= Sleep apnoea | Breathing that stops again and again during sleep, often with loud snoring.

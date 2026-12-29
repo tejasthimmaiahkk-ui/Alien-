@@ -1,0 +1,92 @@
+# danger | Dangers | What really kills humans | Staying alive | body
+Fear is a poor map. Humans are born afraid of snakes, heights and the dark. They aren't afraid of salt, sofas or a scooter ride without a helmet, which kill far more of them. An alien can do better. Look at the numbers first and then decide what to be careful about.
+%% What it covers: The large risks, in the order in which they matter.
+%% Normal operation: Belt, helmet, sober, no phone. Water with care. Heat with respect.
+%% Upkeep: Check your blood pressure, your smoke alarm, your brakes and your fears once a year.
+%% Warning signs: Speed, alcohol, tiredness and showing off. Two together is a stop.
+
+## da-map | riskmap wide | Fear against fact
+The demo asks you to guess first. Drag nothing, just choose which of two things kills more people in a year. Then the picture appears, with the size of the true risk beside the size of the headlines.
+In India about 63 percent of deaths come from long illnesses such as heart disease, stroke, lung disease, cancer and diabetes. Road crashes alone took 1,84,769 lives in 2025. That is more than 500 a day, and hardly a headline.
+~ Quiet, slow and common beats loud, sudden and rare. | A crash with 300 dead is news. Three hundred separate funerals are not.
+^ gt-avail
+@! Road accidents in India 2025, Autocar India | https://www.autocarindia.com/industry/india-lost-185-lakh-people-to-road-accidents-in-2025-440900
+? What if I feel afraid of flying? | The fear is real and the risk is tiny. The ride to the airport is the dangerous part. Slow breathing helps for take-off.
+? What if I feel no fear at all? | Then use rules in place of fear: belt, helmet, sober, slow. Rules don't depend on mood.
+? What if I hear about a new danger every day? | Ask for the number: how many people, out of how many, in what time, compared with what?
+= Risk | How likely something is, combined with how bad it would be.
+= Base rate | How common something is before you look at the special case.
+= Non-communicable disease | A long illness that isn't passed from person to person, such as heart disease or diabetes.
+
+## da-road | braking | The road: your highest daily risk
+On a road, a soft body moves at speeds for which nothing in its history prepared it. What kills is energy, and energy grows with the __square__ of speed. Twice as fast means four times the energy and four times the braking distance.
+In India in 2025, nearly half of the dead were on two-wheelers and a fifth were on foot. About 70 percent of deaths were linked to speeding.
+Pull the speed up in the demo and see where you stop.
+- Helmet: Lowers the risk of death more than six times. Buckled, with the ISI mark, for both riders, also for five minutes.
+- Seat belt: Cuts the risk of death by up to half. In the back too. An unbelted passenger becomes a projectile.
+- Phone: Makes a crash about four times more likely. Hands-free is hardly better.
+- Speed: One percent faster means about four percent more risk of a fatal crash.
+- Alcohol or tiredness: Take a cab, or sleep there.
+!! Cross or ride and stay alive
+1. On foot, walk facing the traffic, wear something light at night, and cross where drivers can see you early.
+2. Look at the driver's face before you step out. If they haven't seen you, you don't exist.
+3. On two wheels, ride where you can be seen in mirrors, and never beside a lorry.
+4. Keep two seconds of distance, four in rain.
+5. Before a turn: mirror, signal, look over your shoulder.
+6. Assume that somebody will jump the red light. Wait one second at green.
+7. If tired, stop. Opening the window doesn't help. Twenty minutes of sleep does.
+~ Most crashes happen near home. | You ride there most, and there you stop paying attention.
+@ Road traffic injuries, WHO, July 2026 | https://www.who.int/news-room/fact-sheets/detail/road-traffic-injuries
+? What if my cab driver is speeding or on the phone? | Say, "Please slow down, I feel sick." If it goes on, get out at a safe and busy place.
+? What if everyone rides without a helmet here? | Then everyone shares the risk. Look at the number, not at the crowd.
+? What if I witness a crash? | Stop safely, call 112, warn the traffic, press on bleeding, and don't pull people out unless there is fire. The law protects helpers.
+^ gt-group, gt-over
+= Braking distance | How far a vehicle travels while the brakes work. It grows with the square of speed.
+= Reaction distance | How far you travel before you even touch the brake.
+= Kinetic energy | The energy of motion, which has to go somewhere when you stop.
+
+## da-nature | hazard | Water, heat, lightning, earthquakes
+Nature kills by surprise, and all these surprises have a known first move. Practise the moves in the demo, since you won't have time to think.
+- Heat: Hottest from noon to three. Shade, water, wet cloth, slow down. Confusion, or hot skin in a person who has stopped making sense, is heat stroke. Cool them hard and call 112.
+- Water: Never swim alone or after drinking. Drowning is quiet: no shouting, only a head that goes under. Throw something that floats. Don't jump in.
+- Floods: Fifteen centimetres of fast water can knock you over, sixty can carry a car. Turn around. Stay away from fallen wires.
+- Lightning: If you hear thunder, you are in range. Go into a house or a closed car. Never stand under a tree. Wait thirty minutes after the last thunder.
+- Earthquake: Drop, cover, hold on. Under a strong table, away from glass. Don't run and don't use a lift. Outside, go to an open space.
+- Fire: Stay low, feel doors with the back of your hand, use the stairs, close doors behind you. If clothes burn: stop, drop, roll.
+~ Learn the exits of every building when you enter it. | It feels strange for three seconds. In smoke you have about as long.
+@ Dos and don'ts, National Institute of Disaster Management | https://nidm.gov.in/PDF/IEC/Dosnewnidm.pdf
+? What if I live in an earthquake zone? | Fix heavy cupboards to the wall, keep nothing heavy above the bed, and agree on a meeting place.
+? What if I'm caught outside in lightning? | Get away from trees, water, poles and hilltops. Crouch low on the balls of your feet with heels together. Don't lie flat.
+? What if there is a warning on my phone? | Act on the first one. Charge the phone, fill water, pack documents, and leave early if they say leave.
+= Evacuation | Leaving a dangerous place early and in order.
+
+## da-violence | lines | Danger from other humans
+Most humans never hurt anyone. Those who do are more often known to the victim than strangers. The best protection isn't strength. It is noticing early, leaving early, and having people who know where you are.
+Warning signs in a person: they ignore a small no, they rush you, they separate you from friends, they frighten you and then say it was a joke, they check your phone. One is a note. Several are a pattern.
+!! If a situation turns bad
+1. Trust the uneasy feeling and move toward light, people and exits. You owe nobody politeness.
+2. Make space. Speak loudly and simply: "Stop. Go back."
+3. If they want your phone or money, give it. Both can be replaced.
+4. Call 112. If you can't speak, stay on the line. Many phones have an emergency shortcut, but some sound an alarm, so learn beforehand what yours does.
+5. Afterwards go to a safe place and tell somebody you trust. See a doctor soon, even for injuries that look small.
+6. Write down what happened, keep messages and clothes as they are, and decide in your own time about the police.
+- Helplines in India: 112 for police and all emergencies, 181 for women, 14490 for the National Commission for Women, 1098 for children, 14567 for older people.
+~ It wasn't your fault. | Humans ask the victim what they did, because it makes the world feel controllable.
+^ gt-just
+@ Helplines, National Commission for Women | https://www.ncw.gov.in/other-useful-helplines/
+? What if the danger is at home? | You aren't alone and it isn't normal. Call 181 or 112 from a phone that isn't checked. A bag with documents, money, medicine and a key at a friend's house makes leaving possible.
+? What if I see it happen to someone else? | Get others, make noise, ask the person "Are you all right?", film only if somebody is already helping, and call 112. In studies of public fights, somebody stepped in about nine times out of ten.
+? What if I'm being followed? | Cross the road, go into a shop, and call someone aloud. Don't go home first.
+= Boundary | A limit that you set on what others may do to you.
+= Coercive control | A pattern of rules, checking, isolation and fear used to run another person's life.
+
+## da-stack | swiss wide | Why accidents need several holes
+A disaster is rarely one big mistake. It is usually five small ones in a row. Each protection has holes, like a slice of cheese. Harm gets through when the holes line up.
+This is good news. You don't have to be perfect. You need more than one slice, and you need to notice when one is missing. Pilots call the skill __threat awareness__. Tired, plus rain, plus late, plus phone: that is four holes. Take one away.
+~ Near misses are free lessons. | People laugh with relief and forget. Ask at once: what would have stopped that earlier?
+? What if I'm careful in one thing only? | One slice always has a hole somewhere. Add a different kind of slice and not the same one twice.
+? What if safety makes life boring? | It is the other way round. Climbers live long by checking the rope, and that is why they get to climb.
+? What if I feel sure? | Certainty is when people skip the check. Use a checklist precisely when you feel you don't need it.
+= Swiss cheese model | The idea that harm happens when gaps in several layers of protection line up.
+= Near miss | Something that almost went wrong, and a free lesson.
+= Checklist | A short written list that catches what memory drops.

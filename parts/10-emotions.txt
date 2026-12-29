@@ -1,0 +1,89 @@
+# emotions | Emotions | Emotions: the body's opinion about what matters | Emotions | mind
+This is the strangest part of being human. Without asking you, the body changes your heart, breath, muscles and thoughts, and calls it "how I feel". It isn't a malfunction. It is an older and faster kind of thinking, and it carries information that you can't get in any other way. It also makes mistakes with great confidence.
+%% What it does: Points at what matters to you, prepares the body to act, tells others.
+%% Normal operation: Feelings rise, peak and fade, often within minutes, unless they are fed.
+%% Upkeep: Name them daily. Sleep, eat, move, talk. Answer the need behind them.
+%% Warning signs: Two weeks of low mood or lost joy, panic that shrinks your life, thoughts of dying.
+
+## em-what | emotionmap | What an emotion is made of
+An emotion has four parts that start together: a __change in the body__, an __urge__ to do something, a __story__ about why, and a __feeling__ that you notice last. Fear quickens the heart and says run. Anger heats the arms and says push. Sadness drains the limbs and says stop, call someone.
+The demo shows where people said they felt each one, in the thermal colours of your old eyes. The pattern was similar across several cultures in the study behind it, though it is people's own reports and not a real temperature.
+| Emotion | What it usually says | What it asks for |
+| Fear | Something may harm you | Safety, information, preparation |
+| Anger | A limit or a value was crossed | A clear no, repair, change |
+| Sadness | Something was lost | Time, comfort, letting go |
+| Disgust | This could contaminate you | Distance |
+| Shame | You may be thrown out of the group | Connection, honesty, and often kindness to yourself |
+| Guilt | You broke your own rule | Repair |
+| Envy | You want what they have | A look at what you truly want |
+| Loneliness | You are too far from others | A person, not a screen |
+| Joy | More of this | Noticing it, sharing it |
+~ Ask what the feeling is for, before you ask whether it is right. | People argue with feelings or obey them. Both skip the message.
+@ Bodily maps of emotions, PNAS study | https://pubmed.ncbi.nlm.nih.gov/24379370/
+? What if I feel nothing? | Numbness is also a state. It often follows too much, too long. Sleep, safety and one trusted person usually bring feeling back. If it lasts for weeks, see a professional.
+? What if I feel two opposite things? | Normal. You can love a person and want to throw their phone out of the window. Name both.
+? What if my feeling is "wrong"? | A feeling can't be wrong, only the story behind it can. Check the story.
+= Emotion | A fast, whole-body reaction to something that matters, with a feeling, an urge and a story.
+= Feeling | The part of an emotion that you notice.
+= Mood | A longer, weaker background state without one clear cause.
+= Urge | The action that an emotion pushes you toward.
+
+## em-wave | wave | Feelings are waves, if you let them be
+The chemical surge of an emotion is short. What keeps it alive for hours is the mind telling the story again. Each retelling sets off the next surge. That is a __reinforcing loop__, and you can step out of it.
+Trigger a wave in the demo, then choose: feed it, fight it, or let it pass while you breathe. Fighting is the surprise. Pushing a feeling away tends to bring it back stronger.
+!! Ride out a strong feeling
+1. Stop moving toward the phone, the fridge or the argument.
+2. Name it in a few words: "This is anger, about seven out of ten."
+3. Find it in the body. Where is it? Hot, tight, heavy?
+4. Breathe out slowly, longer than you breathe in, for two minutes.
+5. Say, "This will pass, and I don't have to act on it yet."
+6. When it is below four out of ten, ask what it wants, and choose what to do.
+~ Decide nothing above seven out of ten. | At that height every idea feels obvious.
+? What if the feeling doesn't pass? | Check what feeds it: no sleep, alcohol, scrolling, replaying, or a real problem that is still there. Real problems need action after the wave.
+? What if I cry? | Good. Tears are normal in every kind of human. The rule that some may not cry is only a local custom, and it does harm.
+? What if I panic? | A panic attack feels like dying and peaks within minutes. Breathe out slowly, feel your feet, wait. The first time, get checked by a doctor, because heart trouble can feel similar.
+^ gt-hot
+= Rumination | Turning the same painful thoughts over and over without getting anywhere.
+= Panic attack | A sudden wave of fear with strong body signs that peaks within minutes.
+= Suppression | Pushing a feeling down, which usually raises the inner stress.
+
+## em-name | namer flip | The skill of exact names
+People who can tell "irritated" from "humiliated" from "exhausted" handle life better than people who only have "bad". The word isn't decoration. It tells you what to do next. Tired needs sleep. Humiliated needs respect. Lonely needs a person.
+Scientists call it __emotional granularity__, and brain studies suggest that putting feelings into words turns the alarm down a little.
+Use the demo when you don't know what is going on. It narrows the feeling by three questions.
+~ "I feel that you don't respect me" is not a feeling. | It is a verdict about someone else. "I feel hurt" can be answered. The verdict can only be denied.
+@ Putting feelings into words, brain study | https://pubmed.ncbi.nlm.nih.gov/17576282/
+? What if my language has no word for it? | Use a picture: "like a lift dropping", "like a wet towel". It does the same job.
+? What if I'm always "fine"? | Write one line each evening: what happened, what I felt, where in the body. After three weeks you'll have more words.
+? What if other people laugh at feeling words? | Then use them inside your own head. They still work there.
+= Emotional granularity | Being able to tell similar feelings apart and name them exactly.
+= Affect labelling | Putting a feeling into words, which tends to lower its strength.
+
+## em-story | appraisal | The same event, four feelings
+A friend doesn't answer your message for a day. You can feel hurt, worried, angry or nothing at all. The event is the same. What changed is the sentence that ran through your head so fast that you didn't hear it.
+That sentence is an __appraisal__. You can't stop the first one. You can write it down, ask what else could explain the event, and see what your body does with the second one.
+This isn't positive thinking. Sometimes the unpleasant story is the true one. The aim is to check.
+!! Check the story
+1. Write the event as a camera would see it, with no opinions.
+2. Write the story that you told yourself.
+3. List two other stories that fit the same facts.
+4. Ask what you would need to see to tell them apart.
+5. Go and look, or ask the person.
+~ People argue for years about a story that nobody ever checked. | Checking risks being wrong, and being hurt feels like proof.
+^ gt-confirm, gt-just
+? What if the bad story is true? | Then you've lost nothing, and you can act on something solid.
+? What if I can't think of another story? | Ask what a friend would say, or what you would tell a friend.
+? What if someone tells me that it's "all in my head"? | Feelings happen in the whole body and are always real. Whether the story fits is another question.
+= Appraisal | The quick judgement of what an event means for you, which shapes the feeling.
+= Reappraisal | Looking for another true meaning of the same event.
+
+## em-list | emoguide wide | Field guide to nine difficult visitors
+You'll meet each of these many times. They come with a script and they are convincing. For each one, the guide says how it lies, what is true in it, and what helps.
+~ Boredom belongs on this list. | It feels like nothing is happening. It is an urge to change something, and most phones are built to swallow it.
+? What if envy eats me? | Turn it into a question: which part of their life do I want, and would I pay their price for it? Then unfollow whatever only stings.
+? What if I can't forgive? | Forgiving means putting down the weight. It doesn't mean trusting again, saying it was fine, or going back.
+? What if guilt won't leave after I made up for it? | Then it is no longer guilt but a habit. Say what you did, what you repaired and what you learned, and close the file.
+= Shame | The feeling that you yourself are bad, as opposed to something you did.
+= Guilt | The feeling that something you did was wrong, which points at repair.
+= Envy | Pain at someone else having what you want.
+= Grief | The long, uneven response to a loss.

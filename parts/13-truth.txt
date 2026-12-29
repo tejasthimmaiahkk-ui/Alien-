@@ -1,0 +1,296 @@
+# truth | Ground truth | Ground truth: how this mind will mislead you | Bias and evidence | truth
+Everything else in this manual reaches you through an instrument that is bent. The human mind was built to be quick, social and good enough, and not to be accurate. It bends in known directions. That is lucky, because an error with a known direction can be corrected. So this part is a cold room, apart from the rest of the building. You go in with a belief, leave the feelings at the door, and measure.
+%% What it covers: Seventeen traps with the evidence behind them, and four tools against them.
+%% How to use it: Fall into the trap first. Every demo lets you. Then read.
+%% Upkeep: One belief a week through the cold room. Large decisions always.
+%% Warning signs: Feeling certain, being in a hurry, everyone agrees, it flatters you.
+
+## gt-fall | firstfall wide | Fall first
+Before any theory, five quick questions. Answer with the first thing that comes to mind. Be honest, nobody is watching and nothing is saved.
+People often describe two ways of thinking. One is fast, automatic and always on. The other is slow, effortful and lazy. It isn't two places in the brain, only a useful picture. A __bias__ is what happens when the fast one answers and the slow one signs without reading.
+Two honest warnings for this part. Knowing about a bias does little to remove it. In one study, people believed repeated false statements more even when they knew better. What works is changing the procedure: write it down, look for the opposite, use a number, ask someone. And don't use this part as a weapon. The bias you spot in others is the easy one.
+~ "I know about biases, so I'm less biased" is one of them. | From inside, a bias feels exactly like seeing clearly.
+@ Knowledge does not protect against illusory truth | https://pubmed.ncbi.nlm.nih.gov/26301795/
+? What if I got all five right? | You've seen questions like these before, or you're careful. The next traps don't look like puzzles.
+? What if my gut is usually right? | Gut feeling is good where you had thousands of tries with quick, honest feedback: driving, cooking, chess. It is bad where feedback is slow or missing: investing, hiring, choosing partners.
+? What if thinking about all this makes me doubt everything? | Then use it by size. For lunch, guess. For things that cost much or can't be undone, use the cold room.
+= Cognitive bias | An error in judgement that goes in a predictable direction.
+= Heuristic | A mental shortcut that is quick and usually good enough.
+= Debiasing | Changing the way a decision is made so that a known bias does less harm.
+
+## gt-confirm | rule246 | Confirmation: the mind hunts for a yes
+You believe something, and from then on you see it everywhere. You look for cases that fit, ask questions that can only be answered with yes, and read the other side only to find its mistakes. No bad intention is needed.
+The demo has a hidden rule for three numbers. One example fits it: 2, 4, 6. Try other triples and find the rule. Most people collect one yes after another and announce the wrong rule with great confidence.
+The way out is one question: __what would I expect to see if I were wrong?__ Then go and look for exactly that.
+~ A "no" teaches more than ten "yes". | A no feels like losing.
+? What if I look for the opposite and find nothing? | Good. Your belief is now stronger than before, for a better reason.
+? What if everyone around me agrees with me? | You probably chose them because they do. Find one informed person who disagrees and ask them to explain it.
+? What if my search engine confirms it? | It answers what you typed. Search for the opposite claim too, in neutral words.
+= Confirmation bias | Looking for, noticing and remembering what fits what you already believe.
+= Falsification | Trying to prove yourself wrong as a way of finding out what is true.
+
+## gt-avail | newsflash flip | Availability: loud is not the same as frequent
+Asked how common something is, the mind doesn't count. It checks how easily an example comes up. Vivid, recent and frightening things come up easily. So sharks feel common, and stairs don't.
+Watch the stream in the demo for fifteen seconds and then say what you saw more often.
+This is the bias that decides what whole countries are afraid of. The cure is a boring question: __how many, out of how many?__
+~ If it's in the news, it is news because it's rare. | Nobody reports that forty million people came home safely.
+? What if I'm afraid of something rare? | You don't have to argue with the fear. Do what the numbers say, and let the fear ride in the back seat.
+? What if I have no numbers? | Ask what you would see if it were common, in your own street, over your own last year.
+? What if the danger is new? | Then old numbers don't help. Look at how fast it grows, and ask what a cautious first step would cost.
+= Availability bias | Judging how common something is by how easily examples come to mind.
+
+## gt-anchor | wheel | Anchors: the first number pulls the rest
+Someone says a number. It can be random, absurd, or chosen to cheat you. Your own estimate will now land closer to it than it would have. This is one of the effects that held up best when many laboratories repeated famous experiments.
+It is used on you every day: the crossed-out price, the first offer, the "suggested donation".
+!! Defend yourself against an anchor
+1. Before you see any price or offer, write down your own number and the reason for it.
+2. If you've already heard one, make a second estimate from the opposite end.
+3. Ask, "What would I say if they had named half of that?"
+4. In a negotiation, if you know the value, name your number first.
+~ Even an obviously random number works. | You notice it, dismiss it, and start counting from it.
+@ Many Labs replication project, summary | https://www.bitss.org/?p=6764
+? What if I'm asked for my expected salary first? | Give a range that you've researched, with the lower end where you'd be content.
+? What if a discount looks huge? | Cover the old price with your thumb. Would you buy it at this price without the story?
+? What if I must estimate something in a team? | Everybody writes their number down silently before anyone speaks.
+= Anchoring | The pull of the first number on every later estimate.
+
+## gt-over | calib wide | Overconfidence: how wide is your "sure"?
+In the demo you give a lowest and a highest guess for six facts, so wide that you're 90 percent sure the truth is inside. Don't look anything up. If you know yourself well, you'll catch five or six. Most people catch two to four.
+Overconfidence is measured in several ways, and this one, ranges that are too narrow, is among the most stable. It is why projects are late, why drivers overtake, and why traders trade too much.
+The popular claim that the least able people are the most sure of themselves is much shakier. A good part of that famous curve appears even in random numbers.
+~ Say your confidence as a number. "I'm 70 percent sure." | It sounds weak, and it is the only version that can be checked later.
+@ A statistical explanation of the Dunning-Kruger effect | https://pmc.ncbi.nlm.nih.gov/articles/PMC8992690/
+@ Training forecasters, study | https://dlab.sauder.ubc.ca/journal/16/16511/jdm16511.html
+? What if I need to look confident? | You can be clear and calibrated: "My best guess is Tuesday. I'd be surprised if it's later than Friday."
+? What if I'm the opposite and doubt everything I do? | Test that too. Predict your results in numbers and check them. Doubt can be as badly calibrated as pride.
+? What if experts disagree? | Look at their record of past predictions, if one exists. Fame isn't a record.
+= Overconfidence | Being more certain than your accuracy justifies.
+= Calibration | How well your stated confidence matches how often you are right.
+= Dunning-Kruger effect | The claim that the least skilled overrate themselves most. Much of the famous curve may be a statistical artefact.
+
+## gt-group | cascade | The crowd: when others think for you
+Following others is one of the best shortcuts there is. If everybody runs, run. It breaks down when the others are also only following. Then a small accident at the start grows into a landslide, and it looks like proof.
+In the demo, the same eight songs are released in four separate worlds. First nobody sees the numbers. Then everybody does.
+The crowd also stops people from helping, since each waits for the others. Yet the old story that groups never help is too dark. In recordings of real public fights in three countries, someone stepped in about nine times out of ten.
+~ Popular means popular. | It isn't the same as good, and it isn't the same as bad either.
+@ Bystanders in real conflicts, CCTV study | https://eprints.lancs.ac.uk/id/eprint/134891/
+? What if I'm the only one who disagrees? | Say it as a question: "What am I missing?" One voice of doubt makes it much easier for the next one.
+? What if everybody is investing in it? | Ask who is left to buy after you.
+? What if my family wants what everyone does? | Ask what they fear would happen to you otherwise. That conversation is more useful than the one about everyone.
+= Social proof | Taking what others do as evidence of what is right.
+= Information cascade | People copying each other until the early choices, right or wrong, decide everything.
+= Groupthink | A group agreeing in order to stay together instead of finding the truth.
+
+## gt-cause | confound | Cause: together is not because of
+Two things rise together and the mind writes a story in which one pushes the other. There are always at least five other explanations: the cause runs backwards, a third thing moves both, it is chance, only certain cases were counted, or it was going to change anyway.
+In the demo, ice cream seems to drown people. Colour the days by temperature and the story changes.
+!! Test a claim about cause
+1. Could it be the other way round?
+2. What third thing could move both?
+3. Compared with what? Look for a group that didn't get it.
+4. Were the groups formed by chance, or did people choose?
+5. How big is the effect, in plain numbers?
+6. Has somebody else found it again?
+~ "It worked for me" is one case without a comparison. | You can't see the version of you that did nothing.
+? What if it's only a correlation? | It is still a clue. It tells you where to look, not what to do.
+? What if there is no experiment? | Then look for many different kinds of evidence that point the same way. That's how smoking was convicted.
+? What if a study says "linked to"? | Read it as "seen together with". Then ask what else those people have in common.
+= Correlation | Two things that change together.
+= Confounder | A third thing that influences both and makes them look linked.
+= Control group | People who don't get the treatment, so that there is something to compare with.
+= Randomised trial | A test in which chance decides who gets what, which breaks hidden links.
+
+## gt-regress | regress flip | Regression: extreme things drift back
+After an unusually good day comes, on average, a more ordinary one. After a terrible day comes a better one. Nothing caused it. Extreme results contain a lot of luck, and luck doesn't repeat.
+Trainers who shout after bad performances see improvement. Those who praise after great ones see decline. So generations of teachers learned that shouting works. In the demo, the pilots only roll dice, and shouting still "works".
+~ Whatever you do at your worst moment will seem to help. | Remedies are bought at the bottom.
+? What if my back got better after the bracelet? | It might have anyway. Try it next time on a coin flip: heads you wear it, tails you don't, and write it down.
+? What if a fund was the best last year? | Skill may be there, luck surely is. Expect less next year.
+? What if I had a brilliant first month in a job? | Enjoy it, and don't promise it as the normal level.
+= Regression to the mean | The tendency of extreme results to be followed by more ordinary ones.
+
+## gt-survive | survivors wide | Survivors: only the winners give talks
+You hear from founders who left college and became rich. The ones who left college and became poor aren't invited. If you study only winners, you'll find habits that they share, and the losers had the same habits.
+In the demo, a thousand people try something risky. Success here is pure chance. Then the winners step onto the stage and explain how they did it.
+~ Ask to see the graveyard. | Failures are quiet, and they make bad videos.
+? What if there is still something to learn from winners? | Yes, as ideas to test. For proof you need the losers as well.
+? What if a fund company shows only good funds? | The bad ones were closed or merged. Ask how many it started with.
+? What if old buildings really are better built? | The ugly weak ones fell down. You're looking at the survivors.
+= Survivorship bias | Drawing conclusions from those that made it, because the others can't be seen.
+= Selection bias | An error that comes from how the cases were chosen.
+
+## gt-base | basegrid | Base rates: how common is it to begin with?
+A test for a rare illness is 90 percent accurate, and yours is positive. How sure can you be that you have it? Almost everyone says 90 percent. If the illness is rare, the true answer can be below 10.
+The reason is simple when you count people instead of percentages. In the demo, a thousand people are tested. Look at how many healthy ones are flagged.
+In one study, only 4 percent of people solved such a task when it was written in percentages, and 24 percent did when it was written in counts. Better, and still not good. So always draw it.
+~ Start with "out of a thousand like this, how many?" | The special case is a person with a story, and the base rate is only a number.
+@ Natural frequencies in reasoning, study | https://pmc.ncbi.nlm.nih.gov/articles/PMC6194348/
+? What if my test is positive? | Ask the doctor: out of a hundred people like me with this result, how many have it? Then usually a second, different test.
+? What if someone fits the description of a thief perfectly? | So do thousands of honest people. Multiply the fit by how common thieves are.
+? What if I start something where most fail? | Begin with the average result of people like you. Then move the number for reasons you can name.
+= Base rate neglect | Ignoring how common something is in general because the particular case is vivid.
+= False positive | A test that says yes when the truth is no.
+= Natural frequencies | Saying "8 out of 100 people" instead of a percentage, which is easier to reason with.
+
+## gt-just | attrib | Blame: they are bad, I was in a hurry
+When I'm late, there was traffic. When you are late, you're unreliable. For ourselves we see the situation, and for others we see the character. It is an easy mistake, because the situation of others is invisible.
+A second one sits beside it: the wish that the world is fair. If something terrible happens to someone, it is comforting to find what they did wrong. Then it can't happen to you.
+Judge three people in the demo. Then uncover what a camera would have shown.
+~ Before you judge, find the situation in which a normal person would do that. | It takes a minute, and anger wants the minute.
+? What if they really are that way? | Then you'll see it again in different situations. One case is a note, five are a pattern.
+? What if I excuse everything? | Explaining isn't excusing. You can understand someone and still say no.
+? What if I'm poor because of my own mistakes? | Some of it may be. Look at both columns, yours and the world's, then work on yours.
+= Attribution error | Explaining others by character and yourself by circumstances.
+= Just-world belief | The wish to see the world as fair, which leads to blaming people for their misfortune.
+
+## gt-halo | halo | Halo: one good thing lights up the rest
+A person is good-looking, so we assume that they're clever. A company is successful, so its culture must be great. A packet is green, so it must be healthy. One bright feature shines on all the features you haven't looked at.
+Choose a shine in the demo and watch the ratings move, while the facts underneath stay the same.
+~ Score each point separately, before you form a whole impression. | The whole impression is ready within a second.
+? What if I hire someone? | Ask everyone the same questions, score each answer at once, and look at the total at the end.
+? What if an expert speaks outside their field? | They are a clever amateur there. Treat them so.
+? What if I'm the one without shine? | Make the facts easy to see: work samples, numbers, references.
+= Halo effect | One good feature making everything else seem better than it is.
+= Structured interview | Asking every candidate the same questions and scoring each answer.
+
+## gt-present | nowlater | Now against later
+Rewards shrink with distance in time, and they shrink fastest right in front of you. So from far away the big, late reward looks better, and as the small early one comes near, it suddenly wins. In the evening you plan the run. In the morning you turn over.
+Move yourself through time in the demo and watch the two lines cross. The point where they cross is where plans die.
+~ Decide while both are far away, and lock it. | In that moment you feel no need for a lock.
+? What if I keep choosing now? | Make now more expensive or later closer: automatic saving, a friend at the door, the first tiny piece of the late reward today.
+? What if life is short and I want to enjoy it? | Then plan the enjoyment, instead of having it chosen by whatever stands nearest.
+? What if I'm poor and later is uncertain? | Then taking it now can be the sensible choice. Impatience isn't always a bias.
+= Present bias | Giving extra weight to what happens right now.
+= Hyperbolic discounting | Value that falls steeply for near delays and slowly for far ones, which makes preferences flip.
+
+## gt-hot | coldhot | Hot and cold: the other you
+Fed, rested and calm, you can't imagine what you'll do when hungry, in love, furious or craving. And in the hot state you can't remember the calm one. Each thinks that it is the real you.
+So the cold one has to build the fences. In the demo it is morning. Choose your locks, then let the evening come.
+~ Never go into the hot place with only a promise. | The promise was made by somebody else, this morning.
+? What if I've already slipped? | Then write down the hot moment exactly: time, place, people, feeling. That's the plan for the next lock.
+? What if someone rushes me into signing? | Heat on purpose. Say, "I never sign on the same day." Good offers survive the night.
+? What if I'm in love and want to move across the world? | It might be right. Ask what the cold you needs in order to be safe if it isn't: money, papers, a way back.
+= Hot-cold empathy gap | The difficulty of imagining how you'll feel and act in another emotional state.
+= Precommitment | Limiting your own future choices while you're calm.
+
+## gt-sunk | sunk | Sunk cost: throwing good after bad
+You've paid, waited or loved for years, so you go on. But what is gone is gone in every future. Only what comes next can differ. The question isn't "how much have I put in?" but "if I came to this fresh today, would I start?"
+Run the project in the demo. At each step you may stop. Notice what the voice in your head says.
+~ Decide the stopping rule before you begin. | Halfway through, stopping feels like admitting something.
+@ Sunk cost effect, replication | https://pmc.ncbi.nlm.nih.gov/articles/PMC12372683/
+? What if I'm really close to the end? | Then the fresh question gives the same answer: the remaining cost is small, so go on.
+? What if it's a relationship? | The good years were real and stay yours. They aren't a debt that has to be paid with more years.
+? What if others will call me a quitter? | Quitting the wrong thing is how you pay for the right one.
+= Sunk cost | What you've already spent and can't get back, which shouldn't decide what comes next.
+= Stopping rule | A condition for quitting that you set before you start.
+
+## gt-plan | planner | Plans: always later than you think
+Students in one study predicted 34 days for their thesis, and 49 if everything went as badly as possible. They needed 56. Most were not even done by their own worst case.
+The reason is that you imagine the one way in which all goes well. There are a thousand ways in which something doesn't. The demo runs your plan a thousand times.
+!! Plan like an outsider
+1. Split the job into steps, and write a likely and a bad time for each.
+2. Find three similar jobs from the past, yours or others', and how long they truly took.
+3. Take that number as your start, not your hope.
+4. Imagine that it has failed badly in a year. Write down why. Fix the top two reasons now.
+5. Promise the 80 percent date, not the middle one.
+~ "This time is different" is what was said each time. | You remember the reasons for the last delay, and each of them was special.
+@ Planning fallacy, overview of the thesis study | https://en.wikipedia.org/wiki/Planning_fallacy
+? What if my boss wants a shorter number? | Offer less for the shorter time, instead of the same for a wish.
+? What if I'm always late in the morning? | Time yourself for five days without hurrying. Use the slowest one.
+? What if I add a buffer and then waste it? | Keep it at the end as one visible block, not hidden in each step.
+= Planning fallacy | Expecting your own work to take less time and money than such work usually takes.
+= Reference class | A group of similar past cases that shows what normally happens.
+= Premortem | Imagining that a plan has failed and asking why, before it starts.
+
+## gt-frame | frames | Frames and losses: same facts, other choice
+"Ninety out of a hundred survive" and "ten out of a hundred die" say the same thing. People choose differently. And losing 1,000 rupees hurts more than finding 1,000 pleases, by most measures. Both effects have been found again in many countries.
+Sellers know it: "Don't miss out" beats "you could get". The demo puts the same facts in two suits.
+~ Turn every sentence round once. | The first version already feels complete.
+@ Prospect theory in 19 countries | https://www.publichealth.columbia.edu/news/global-study-confirms-influential-theory-behind-loss-aversion
+? What if I can't sell a losing thing? | Ask, "If I had this money in cash today, would I buy it?" If not, you're only avoiding the word loss.
+? What if I must explain a risk to someone? | Give both sides and the count: "Of 100 people, 3 get this and 97 don't."
+? What if a refund makes me happy? | It was your money all along.
+= Framing | The way a fact is worded, which changes how it is judged.
+= Loss aversion | Losses weighing more than gains of the same size.
+
+## gt-story | falsemem | Memory: the honest forger
+Look at a list of words in the demo and then say which ones you saw. Most people clearly remember a word that wasn't there. They aren't lying. The mind stores the meaning and rebuilds the details, and it doesn't label which parts are new.
+In the same way, after something happens, you'll feel that you knew it all along. That makes the past look foolish and the future look simple.
+~ Write predictions and agreements down on the day. | You're sure that you'll remember.
+? What if two honest people remember it differently? | That's the normal case. Look for a record, not a liar.
+? What if I "always knew" it? | Find the message in which you said so. If there isn't one, you've learned something about always.
+? What if I'm asked as a witness? | Say what you saw, what you think you saw, and what you were told, as three different things.
+= False memory | A memory of something that didn't happen or happened differently, held in good faith.
+= Hindsight bias | Feeling afterwards that the result was obvious all along.
+
+## gt-check | lateral | Checking a claim in three minutes
+Professional fact checkers do something that clever students and professors didn't do in a well-known study. They leave the page. Instead of reading a site closely to judge it, they open new tabs and find out who is behind it. It's called __lateral reading__.
+Check six claims in the demo. You get only three moves for each.
+!! Before you believe or share
+1. Notice the feeling. Anger, fear or triumph means slow down.
+2. Who is behind it, and what do they earn from it? Search their name, not their site.
+3. What do others say who have no share in it?
+4. Find the original: the study, the full video, the whole sentence, the date.
+5. For a picture, search the image. Many are real and from somewhere else.
+6. If you can't tell, don't share. Saying "I don't know" is an allowed state.
+~ The share button is also a truth test, and nearly nobody reads the question. | Sharing says "look who I am", and accuracy comes second.
+@ Lateral reading, Stanford | https://ed.stanford.edu/news/it-doesn-t-take-long-learn-how-spot-misinformation-online-stanford-study-finds
+? What if a doctor said it in a video? | Is it their field, does a group of specialists say the same, and are they selling something?
+? What if my uncle sends it? | Answer in private and kindly: "I looked it up, the picture is from 2015." In front of the group he has to defend it.
+? What if it's written by a machine? | Fluent isn't true. Ask for the source and open it.
+= Lateral reading | Leaving a page to find out from others who is behind it.
+= Primary source | The original document, data or recording that a claim is based on.
+= Deepfake | A picture, voice or video made by a computer to look real.
+
+## gt-update | bayes | Changing your mind by the right amount
+Truth is seldom a switch. It is a dial. Evidence turns the dial, strong evidence far and weak evidence a little. People do it wrong in two ways: they don't move at all, or they jump to the last thing they heard.
+For each piece of evidence, ask two questions. How likely would I see this if the belief were true? How likely if it were false? If both are the same, it isn't evidence, however impressive it sounds.
+The demo is a thermometer for a belief. Feed it.
+It was once believed that correcting people only makes them dig in deeper. Later studies mostly failed to find that. Facts do move people a little. So correct kindly, and expect small steps.
+~ Say aloud, "I've changed my mind", and be seen doing it. | It looks like weakness to people who've never tried.
+@ The backfire effect, review | https://pmc.ncbi.nlm.nih.gov/articles/PMC7462781/
+? What if I've believed it all my life? | Then many people have told you. That is one source repeated many times.
+? What if my belief holds my family together? | You can treat a belief as true for the heart and still not use it for a medical decision.
+? What if evidence comes from someone I dislike? | Check the fact and forget the messenger.
+= Evidence | Something that you'd expect to see more often if a claim is true than if it is false.
+= Prior | How likely you thought something was before the new evidence.
+= Bayesian updating | Moving a belief by exactly as much as the evidence deserves.
+
+## gt-science | replicate wide | When science itself was wrong
+Science is made by the same minds. Around 2011 psychologists began to repeat their famous experiments, and many didn't work again. That is a scandal and also the system doing its job: no other way of knowing publishes its own mistakes.
+Sort the well-known findings in the demo. Some of the best stories are the weakest.
+| What to look for | More trust | Less trust |
+| How many people | Thousands | Forty students |
+| How often | Repeated by others | Once |
+| Who pays | Public money, open data | The maker of the product |
+| Plan | Written down before the test | "We found something interesting" |
+| Size | Clear in daily life | "Significant", with no size |
+| Story | Boring | Too good |
+~ One study is a rumour with a method. | News needs a headline each day, and knowledge takes ten years.
+@ Hard to replicate findings, British Psychological Society | https://www.bps.org.uk/research-digest/ten-famous-psychology-findings-its-been-difficult-replicate
+@ Do nudges work? Correcting for publication bias | https://pmc.ncbi.nlm.nih.gov/articles/PMC9351501/
+? What if experts change their advice? | Good ones do when the evidence changes. Be more afraid of those who never have.
+? What if I find one study against all others? | Then it's either a breakthrough or an accident. Bet on accident and wait.
+? What if this manual is wrong somewhere? | It surely is. The date and the sources are there so that you can check. That's the whole point.
+= Replication | Repeating a study to see whether the result comes back.
+= Publication bias | Exciting results being printed more often than boring ones, which bends the picture.
+= Meta-analysis | A study that combines the results of many studies.
+= Effect size | How large a difference is, as opposed to whether there is one.
+
+## gt-card | decide wide | The cold-room card
+This is the whole part on one card. Use it for anything that is expensive, lasting or hard to undo. It takes ten minutes. Fill it in here, print it or copy it. Nothing leaves your browser and nothing is stored.
+!! Take a decision through the cold room
+1. Am I hungry, angry, tired, in love, in a hurry or being pushed? Then not today.
+2. Write the decision in one sentence, and at least three options. "Do nothing" is one of them.
+3. How does it usually turn out for people who do this? Start from that number.
+4. What would I expect to see if I were wrong? Have I looked for it?
+5. It's a year later and it failed. Why?
+6. What do I lose if I'm wrong, and can I undo it? If I can, try it small.
+7. Write how sure I am, in percent, with the date. Look at it in a year.
+~ Judge the decision and not the result. | A bad decision can end well by luck, and people then repeat it.
+? What if I've decided in my gut already? | Fill in the card anyway. If the two agree, you lose ten minutes.
+? What if I never decide because I'm always checking? | Set the date for deciding first. For things you can undo, 70 percent sure is enough.
+? What if I decided well and it went badly? | Write that down, in those words. Then look at the next one.
+= Decision journal | Notes of what you decided, why, and how sure you were, to learn from later.
+= Reversible decision | A choice that you can undo cheaply, so that you can make it fast.
+= Outcome bias | Judging a decision by how it turned out and not by how it was made.

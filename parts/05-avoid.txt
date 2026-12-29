@@ -1,0 +1,109 @@
+# avoid | What to avoid | What not to eat, drink or breathe | Avoiding harm | body
+Some things harm this body in minutes and some in decades. Humans fear the first kind and are mostly killed by the second. This part sorts them, so that you spend your caution where it pays.
+%% What it covers: Germs, poisons, slow damage, addictive substances and bad air.
+%% Normal operation: Clean hands, safe temperatures, little salt and sugar, no smoke.
+%% Upkeep: Clear the fridge weekly. Check medicine dates twice a year. Watch the air index.
+%% Warning signs: Swelling of face or throat, trouble breathing, repeated vomiting, blood, confusion. Call 112.
+
+## av-germs | danger-zone | Food that turns against you
+Bacteria in food are invisible and usually have no smell. Between 5 and 60 °C they multiply, and near body temperature some double about every twenty minutes. That is why time matters as much as cleanliness.
+WHO puts the whole subject into __five keys__. Keep clean. Separate raw and cooked. Cook thoroughly. Keep food at safe temperatures. Use safe water and raw materials.
+Leave the dish on the counter in the demo and watch.
+!! Handle a cooked meal safely
+1. Wash your hands with soap for 20 seconds before you start and after touching raw meat, eggs or soil.
+2. Use one board and knife for raw meat and another for everything else.
+3. Cook until the middle reaches 70 °C. Soups should bubble, meat juices should run clear.
+4. Eat within two hours, or cool the food quickly and put it below 5 °C.
+5. Reheat once, until it is steaming all the way through.
+6. If in doubt, throw it out. Smell isn't a test.
+~ Cooked rice is a classic trap. | It looks harmless. Spores survive the cooking and wake up if the pot stands warm overnight.
+@ Five keys to safer food, WHO and PAHO | https://www.paho.org/sites/default/files/2021-06/5chaves-banner_ING.pdf
+? What if I get food poisoning? | Sip ORS, rest, and eat plain food when you can. See a doctor for blood, a high fever, signs of drying out, or if it lasts more than three days. Pregnant women, small children and old people should go early.
+? What if the date has passed? | "Use by" is about safety. "Best before" is about quality, and dry foods are often fine afterwards. Look, smell and use judgement for those only.
+? What if I love street food? | Choose busy stalls, food cooked in front of you, eaten hot. Be careful with cut fruit, chutneys, ice and water.
+= Danger zone | Temperatures between 5 and 60 °C, in which germs in food multiply fast.
+= Cross-contamination | Germs moving from raw food to ready food by hands, boards or knives.
+
+## av-slow | processed flip | The slow ones: salt, sugar, bad fats, factory food
+In one careful experiment, twenty adults lived in a hospital for a month and could eat as much as they wanted. For two weeks the food was ultra-processed, for two weeks it was not. The meals were matched for sugar, fat, salt and fibre. On the factory food people ate about 500 kcal more a day and gained nearly a kilo in two weeks. It was a small and short study, and it fits what larger ones suggest.
+Such food is engineered to be soft, quick and hard to stop eating. Your feeling of fullness arrives late. The meal was over before the message came.
+The demo is about the clock behind that. It shows how speed alone changes how much goes in before "enough" arrives.
+- Eat often: Things that look like a plant, an animal or a simple dish.
+- Eat with care: Bread, cheese, tinned beans, pickles, papad. Watch the salt.
+- Eat seldom: Soft drinks, chips, instant noodles, biscuits, sweet cereals, sausages.
+~ Put the packet in a cupboard and the fruit on the table. | People believe that they decide what they eat. Mostly the nearest thing decides.
+^ gt-present
+@ Ultra-processed diet trial, NIH | https://www.nih.gov/news-events/news-releases/nih-study-finds-heavily-processed-foods-cause-overeating-weight-gain
+? What if I can't stop at one? | Nobody can, that is the product. Decide the amount before opening, put it in a bowl, and close the packet.
+? What if I live on instant noodles? | Improve instead of forbidding. Half the sachet, an egg, a handful of vegetables.
+? What if eating has become a fight with myself? | If you hide it, make yourself sick, skip food as punishment or think about it all day, that is an illness and not a weakness. Tele MANAS on 14416 is a good first call.
+= Ultra-processed food | Factory food made mostly from extracts and additives, designed to be easy to overeat.
+= Satiety | The feeling of having eaten enough, which arrives some time after the food.
+
+## av-poison | poison | Never in the mouth
+Some mistakes can't be corrected. Learn this list once. Then store things so that a tired person, a guest or a child can't make them.
+- Alcohol that isn't sealed and licensed: Illegal liquor can contain methanol, which blinds and kills.
+- Unknown mushrooms, berries, seeds: Datura and castor grow by the road. No folk test for safety works.
+- Household chemicals: Never keep them in drinking bottles. Never mix bleach with acid or toilet cleaner. It makes a poison gas.
+- Other people's medicines: The dose was chosen for another body.
+- Paracetamol in several products at once: Cold remedies contain it too. Too much destroys the liver days later.
+- Honey for babies under one year: It can carry a rare but deadly germ.
+!! If somebody has swallowed something poisonous
+1. Take away what is left, and keep the container and the label.
+2. If they are unconscious, fitting or can't breathe, call 112 or 108 now.
+3. Do not make them vomit. It can burn or choke them.
+4. Do not give milk, salt water or oil to "neutralise" it.
+5. Call the AIIMS poison centre on 1800 116 117, day and night, and say what, how much, when, and the person's age.
+6. Go to a hospital even if they feel fine. Several poisons wait for a day or more.
+~ The most dangerous bottle in the house is the one without a label. | The person who filled it remembers what it is.
+@ National Poisons Information Centre, AIIMS | https://aiims.edu/index.php/en/npic_intro
+? What if a friend becomes confused or sees badly after drinking cheap liquor? | Go to a hospital at once and say "possible methanol". Hours matter.
+? What if I have an allergy? | Write it on your phone's lock screen and tell friends. Swelling of the tongue or face, or trouble breathing, means 112. If a doctor has given you an adrenaline pen, use it first.
+? What if a child ate something off the floor? | Look at what it was, check their breathing, and call the poison centre rather than guess. A swallowed button battery is an emergency even without symptoms.
+= Methanol | A poisonous alcohol found in illegal liquor that can blind and kill.
+= Anaphylaxis | A sudden, life-threatening allergic reaction with swelling and trouble breathing.
+= Overdose | More of a substance than the body can handle safely.
+
+## av-hooks | hooks wide | Substances that rewire the wanting
+Some molecules press the brain's "this matters, do it again" button far harder than food or friends can. The brain defends itself by turning the button down. Then ordinary life feels flat, and the substance is needed just to feel normal. That is __tolerance__, and it is a balancing loop used against you.
+Tobacco kills more than 7 million people a year, about 1.6 million of them only from other people's smoke. Chewed tobacco, gutkha and khaini cause mouth cancer. For alcohol, WHO says plainly that no form of drinking is free of risk. Less is better, and none is best for the body.
+Run the demo: the same dose, week after week.
+- What makes a hook strong: Speed of effect, how often you can repeat it, stress, and friends who use it.
+- The first signs: You need more, you think about it at odd times, you hide it, you defend it.
+- Behaviour can hook too: Betting, games with random rewards and endless feeds use the same button without a molecule.
+!! Quit something that has a hook in you
+1. Write down why, in one sentence, and keep it in your pocket.
+2. Pick a day within two weeks and tell two people.
+3. Remove it from your home, and remove the things that go with it.
+4. List your three strongest triggers and one thing to do instead for each.
+5. Ask for medical help. For nicotine, patches, gum and other medicines raise the chance of success. After heavy daily drinking, never stop suddenly without a doctor, because withdrawal can be dangerous.
+6. Expect cravings. They rise, peak and fall, usually within several minutes. Wait, walk, breathe, drink water.
+7. If you slip, note what set it off and go on from the same day. A slip isn't a return to zero.
+~ Nobody plans to be addicted. | Each single use is harmless enough. The damage is in the slope, and nobody sees the slope from inside one day.
+^ gt-present, gt-group
+@ Tobacco, WHO, June 2026 | https://www.who.int/News-Room/Fact-Sheets/Detail/Tobacco
+@ Alcohol, WHO | https://www.who.int/news-room/fact-sheets/detail/alcohol
+? What if everyone around me drinks or smokes? | Carry a glass of something, say "not today", and change the subject. Most people only want company. If they push, notice what the friendship rests on.
+? What if someone I love is addicted? | You can't quit for them. Say what you see, without insults, offer one concrete step, protect your own money and safety, and get support for yourself.
+? What if I use it only to calm down? | Then the calm is the real need. The part on running emotions has other tools, and they don't raise the price each month.
+= Tolerance | Needing more of a substance to get the same effect.
+= Withdrawal | The unpleasant and sometimes dangerous reaction when a substance is stopped.
+= Craving | A strong urge that rises and passes, usually within minutes.
+= Trigger | A cue that starts an urge, such as a place, a time or a feeling.
+
+## av-air | air | The air you can't refuse
+You can choose your food. You breathe about ten thousand litres of air a day without choosing. The most harmful part is __PM2.5__, dust so fine that it passes through the lungs into the blood. WHO advises an average of no more than 5 micrograms per cubic metre over a year and 15 over a day. Many cities are far above that.
+Check the air quality index the way you check the rain. On bad days, exercise early or indoors, close the windows on the road side, and wear a well-fitting N95 mask outside. Cloth masks stop very little of this dust.
+Move through the day in the demo. The worst air is often in the kitchen.
+- Kitchen: Smoke from frying, wood or dung fires can beat any traffic jam. Use a chimney or exhaust fan, open a window, and move to gas or electric cooking when you can.
+- Room: Incense, mosquito coils and candles make smoke. Use a net or a plug-in instead of a coil.
+- Road: One street away from the main road, the air is much cleaner.
+~ You stop smelling bad air after a few minutes. | The nose reports changes and not levels.
+@ WHO air quality guideline values, as reported | https://www.tribuneindia.com/news/health/who-revises-air-quality-guidelines-recommends-stringent-levels-for-key-pollutants-314759
+? What if I have asthma? | Keep your inhaler with you, know your triggers, and make a written plan with a doctor for bad days.
+? What if I can't afford an air purifier? | Seal gaps, wet-mop instead of sweeping, ventilate when the index is lowest, and don't burn anything indoors.
+? What if everyone cooks with the window closed? | Open it. Say why. This is one of the cheapest health gains in any home.
+!w A gas heater, generator or charcoal fire in a closed room makes carbon monoxide, which has no smell and kills people in their sleep. Never sleep beside one.
+= PM2.5 | Dust particles smaller than 2.5 thousandths of a millimetre, able to pass from the lungs into the blood.
+= Air quality index | A single number that sums up how harmful the air is today.
+= Carbon monoxide | A poisonous gas without colour or smell, made by burning with too little air.

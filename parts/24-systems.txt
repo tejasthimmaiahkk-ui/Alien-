@@ -1,0 +1,93 @@
+# systems | Systems | System thinking: how to conquer without fighting everything | Systems | whole
+Until now this manual has handed you parts. Now you see the machine. Sleep, money, mood, friends and skills push and pull on each other, with delays, in loops. Whoever pushes only on the spot that hurts often makes it worse. Whoever finds the loop needs far less strength. That is what it means here to conquer: not to beat others, but to move a system that is much bigger than you.
+%% What it does: Shows why problems return, and where a small push does a lot.
+%% The four parts: Stocks, flows, loops, delays.
+%% Upkeep: When something goes wrong for the third time, stop fixing it and draw it.
+%% Warning signs: "I've tried everything." The same fight again. The cure needs a bigger dose each time.
+
+## sy-stock | bathtub | Stocks and flows: the bathtub under everything
+A __stock__ is what has piled up: money, trust, fitness, debt, knowledge, clutter, tiredness. A __flow__ is what goes in and out per day. You can't change a stock directly. You can only change its flows and wait.
+This explains many disappointments. A week of training doesn't make you fit, because the stock is large and the flow is small. And one week of laziness doesn't ruin you, for the same reason.
+Set the flows in the demo. Then try to reach a line, and notice how long the level goes on rising after you've begun to turn the tap down.
+| Stock | Flows in | Flows out |
+| Health | Sleep, food, movement | Wear, stress, poison |
+| Trust | Kept promises | Broken ones, silence |
+| Skill | Practice at the edge | Forgetting |
+| Savings | Income | Spending |
+| Debt | Borrowing, interest | Paying back |
+| Calm | Rest, people, order | Noise, conflict, haste |
+~ Ask of any problem: what has piled up here, and since when? | People look at yesterday. The level comes from years.
+? What if I want quick results? | Look at the flow and not at the stock. "I trained three times this week" is a success today. "I'm fit" comes in six months.
+? What if a stock has been bad for years? | Then be patient and friendly with it. Stop the outflow first, it's usually easier than raising the inflow.
+? What if I can't see the stock? | Find a gauge: resting pulse, days without a quarrel, months of savings, unfinished things on the list.
+= Stock | An amount that builds up or drains over time.
+= Flow | How much goes into or out of a stock in a given time.
+= System | Parts that influence each other so that the whole behaves in its own way.
+
+## sy-loops | loopplay wide | Loops: why life runs away or runs in circles
+Two kinds of loop make up nearly all behaviour.
+A __reinforcing loop__ feeds itself: better sleep, more energy, more movement, better sleep. Or: debt, interest, more debt. It grows slowly, then suddenly, upward or downward. The same loop can be an angel or a devil, only the direction differs.
+A __balancing loop__ pulls back to a set point: hunger, thermostat, "I always end up in the same quarrel, the same chaos, the same bank balance". It resists you, politely, for ever, until you change the set point.
+Push the loops in the demo and see which kind you have.
+!! Draw your own loop
+1. Write down the thing that bothers you, as something that can go up or down.
+2. Ask, "What makes it go up?" Write that beside it, with an arrow.
+3. Ask the same about that thing. Go on until you're back at the first.
+4. Mark each arrow: same direction, or opposite.
+5. Count the opposites. Even number: reinforcing. Odd number: balancing.
+6. Look for the arrow that is easiest to cut or to strengthen.
+~ Vicious circles are only good circles that run backwards. | From inside it feels like fate.
+? What if my loop has ten arrows? | Then draw only the three that you've seen with your own eyes in the last week.
+? What if I always fall back? | A balancing loop with a hidden goal. Ask: "What is this behaviour good for?" It usually protects something.
+? What if two people are in the loop? | "I nag because you withdraw, you withdraw because I nag." Nobody started it. Either one can stop it.
+
+## sy-delay | shower | Delays: the reason why you overdo everything
+The shower is too cold. You turn it. Nothing. You turn it more. Then you burn yourself, turn it back too far, and freeze. Between cause and effect there is a pipe.
+Life is full of pipes. Food and weight: weeks. Smoking and cancer: decades. Practice and skill: months. Kindness and trust: months. Anyone who doesn't know the pipe turns too far, or gives up just before it works.
+Try to hit the green zone in the demo. Then make the pipe longer.
+~ Write down when you expect to see something. | Without a date you'll judge after four days.
+= Feedback | An effect that comes back and influences its own cause.
+^ gt-present, gt-cause
+? What if nothing happens? | Ask how long the pipe is, for others who did the same. Before that time, "nothing" is no information.
+? What if it's working and I want more? | Wait for one full pipe length before you turn again.
+? What if I must decide before the effect shows? | Look for an early sign: not the weight but the meals, not the sale but the talks.
+= Delay | The time between an action and its visible effect.
+= Oscillation | Swinging back and forth past the goal, usually from reacting too strongly to a delay.
+= Leading indicator | An early sign that shows where the stock will go.
+
+## sy-lever | leverage | Leverage: where to push
+Not all places to push are equal. The scientist Donella Meadows, who made this idea known, ranked them. In plain words, from weak to strong:
+- Numbers: "Ten minutes less phone." Easy, small effect.
+- Buffers: More savings, more sleep, more slack. Makes you hard to break.
+- Delays: Find out sooner. A daily weather report about your money instead of a yearly shock.
+- Loops: Strengthen a good circle, cut a bad one.
+- Information: Who sees what, and when. The bill on the fridge.
+- Rules: "No phones in the bedroom." One decision replaces a thousand.
+- Goals: What is the whole thing for? Change this and everything else rearranges itself.
+- The picture in your head: "I'm someone who ..." The strongest and the hardest.
+Try the same amount of effort at different places in the demo.
+~ People push hard on the right spot in the wrong direction. | More roads bring more cars. More pressure brings less love.
+? What if I can only change small things? | Then choose a small thing that sits in a loop. It will be turned over again and again.
+? What if I don't know where the lever is? | Where do good days differ from bad ones? The first difference in the day is a good candidate.
+? What if others don't want to change? | Change the information or the rule that you both live by, together, not the person.
+= Leverage point | A place in a system where a small change has a large effect.
+= Slack | Spare room in time, money or energy that absorbs shocks.
+= Bottleneck | The narrowest place, which decides the speed of the whole.
+
+## sy-trap | traps wide | Six traps that catch everyone
+Certain patterns come up again and again, in marriages, companies and countries. If you know the pattern, you recognise it at the entrance.
+- Shifting the burden: The painkiller hides the pain, the cause grows, the painkiller becomes the problem.
+- Fixes that fail: It helps today and makes it worse next month, like a loan for a loan.
+- Escalation: You're loud, I'm louder.
+- Drifting goals: Each time you lower the bar a little, until there's no bar.
+- Tragedy of the commons: Everyone takes a little too much of what belongs to all.
+- Success to the successful: Whoever has, gets. Usually starts by chance.
+Recognise them in the demo.
+~ The quick fix isn't evil. | It's only that nobody ever comes back for the slow one. Write both down, with a date for the second.
+^ gt-sunk, gt-group
+? What if I'm already in one? | Name it, aloud, to the others in it: "I think we're in an escalation." That alone often takes half its force.
+? What if I profit from it? | For a while. Systems collect their debts.
+? What if I see traps everywhere now? | A known stage. It passes, and leaves behind a calmer way of looking.
+= Shifting the burden | Treating symptoms so well that the cause is never dealt with.
+= Tragedy of the commons | A shared resource ruined because each user takes a bit too much.
+= Unintended consequence | An effect of an action that nobody wanted or foresaw.

@@ -1,0 +1,82 @@
+# society | Society | Society: how millions of humans share one place | Society | people
+Humans live packed together by the million and mostly don't kill each other. That is astonishing. It works because of invisible agreements: money, law, property, borders, traffic lights, queues. None of them exists in nature. All of them are real, because enough people act as if they were.
+%% What it does: Lets strangers cooperate without knowing each other.
+%% Normal operation: Rules, courts, taxes, votes, manners.
+%% Upkeep: Vote, pay tax, know your basic rights, keep papers.
+%% Warning signs: Someone says you have no rights. Someone says rules don't apply to them.
+
+## so-fiction | agreement | Real because we agree
+Take a banknote. As matter, it is a bit of cotton with ink. It buys rice only because the shopkeeper believes that others will take it too. Companies, nations, marriages and laws are made of the same stuff.
+This isn't a trick, it is a technology, the strongest that humans have. It also means that they can be changed, and that they fail when trust runs out.
+Lower the trust in the demo and watch what stops working first.
+~ Ask of any rule: who agreed to this, whom does it help, and who can change it? | People treat old agreements like weather.
+? What if I think the rules are silly? | Many are. Learn which ones carry weight, follow those, and try to change the others openly.
+? What if I break one without knowing? | "Sorry, I'm new here" is accepted nearly everywhere the first time.
+? What if everybody stopped believing in money? | It has happened in some countries. People went back to goods, favours and foreign notes within weeks.
+= Institution | A lasting set of rules and roles, such as marriage, a court or a school.
+= Trust | The expectation that others will keep to the agreement.
+= Social contract | The idea that people accept common rules in return for safety and order.
+
+## so-law | rights wide | Law and your rights
+Law is the set of agreements backed by force. In India, the Constitution stands on top. No other law, officer or office may go against it.
+| Right | In plain words |
+| Equality | The state must treat you like anyone else |
+| Freedom | Speak, move, meet, work and live where you like, within limits set by law |
+| Against exploitation | No forced labour, no children in dangerous work |
+| Religion | Believe, change, or believe nothing |
+| Culture and education | Keep your language and run your schools |
+| Remedies | Go to a court if any of these is broken |
+Alongside stand duties: pay taxes, respect others' rights, don't damage what belongs to all.
+!! If you need the police
+1. Emergency: 112. Say where you are first.
+2. For a crime, any police station must register a serious complaint, even if it happened elsewhere. That is a __Zero FIR__. You can also start one online and sign it within the time they give.
+3. Tell it in order: when, where, who, what, witnesses. Read it before you sign.
+4. You get a copy of the FIR, free. Keep the number.
+5. If they refuse, write to the superintendent of police, or go to a magistrate.
+6. If you are arrested, you have the right to know why, to have someone told, to a lawyer, and to see a magistrate within 24 hours.
+~ Know three numbers and one sentence. 112, 15100 for free legal aid, 1930 for online fraud, and "I would like to speak to a lawyer." | People look up their rights afterwards.
+@! New criminal laws, victims' rights, Press Information Bureau | https://www.pib.gov.in/PressReleasePage.aspx?PRID=2039055
+@ Who gets free legal aid, NALSA | https://nalsa.gov.in/promoting-inclusive-legal-system/
+>> Four questions for any country: What is the emergency number? Can the police stop me and ask for papers? How do I get a free lawyer? Which ordinary things at home are illegal here?
+? What if I can't pay a lawyer? | Women, children, people from Scheduled Castes and Tribes, people with disabilities, people in custody and those with low income get one free. Call 15100.
+? What if an officer asks for a bribe? | Ask for the rule and the receipt. Note name, date and place. States have anti-corruption helplines. If you feel unsafe, leave and complain later.
+? What if someone sends me a legal notice? | Don't panic and don't ignore it. Check the sender, note the date by which you must answer, and show it to a lawyer.
+= Constitution | The highest law of a country, which limits what the state may do.
+= FIR | First Information Report, the written record with which the police begin a case.
+= Zero FIR | A complaint that any police station must accept, wherever the crime took place.
+= Bail | Release until the trial, with conditions.
+= Legal aid | A lawyer paid by the state for people who are entitled to it.
+
+## so-power | power | Who decides
+Power is the ability to make things happen that wouldn't happen otherwise. It comes from five sources: position, money, knowledge, numbers, and being liked. The person at the head of the table often has less than the one who keeps the calendar.
+In a democracy the largest power is given out in tiny pieces, one vote each. It's slow, noisy and annoying, and it has one great advantage: bad rulers can be removed without killing anyone.
+Trace a pothole in the demo. Whom do you ask, and what moves them?
+!! Get something done by a public office
+1. Find the exact office that is responsible. The wrong office is always sorry.
+2. Write one page: what, where, since when, what you ask for, by when. Attach a photo.
+3. Get a receipt or a number.
+4. Remind them after two weeks with that number.
+5. Then file an RTI request: "What was done on complaint number ...?" The answer is due within 30 days.
+6. Go together. Ten signatures move faster than one.
+~ Local elections change your street more than national ones do. | They're boring, and so few people vote in them.
+@ Right to Information, questions and answers | https://tdb.gov.in/index.php/faq
+? What if my vote doesn't matter? | One vote rarely decides. A habit of voting among people like you decides who bothers to listen to them.
+? What if politics makes me angry all day? | Pick one matter that you can influence, spend one hour a week on it, and put the rest down.
+? What if I'm asked which side I'm on? | You can say, "I look at one question at a time." It is a complete answer.
+^ gt-group, gt-confirm
+= RTI | Right to Information: the Indian law that lets you ask public offices for documents and answers.
+= Democracy | A system in which people choose and can remove those who govern.
+= Lobbying | Trying to influence those who make the rules.
+
+## so-diff | lens | Different humans
+Eight billion humans have invented thousands of ways to eat, pray, marry, mourn and joke. When you meet one that shocks you, the shock tells you about your own training first.
+People are also sorted into boxes by others: caste, colour, gender, religion, language, disability, wealth, whom they love. The boxes decide who gets the loan, the flat and the benefit of the doubt. In India discrimination by caste is forbidden by the Constitution, and it goes on.
+Change the lens in the demo. The same day looks different from another body.
+~ If you've never noticed a certain problem, that may be because it isn't yours. | A wall that opens for you doesn't look like a wall.
+^ gt-just, gt-group
+? What if I say something hurtful by mistake? | "Thank you for telling me. I didn't know. I won't say it again." Then really don't.
+? What if I'm treated badly because of who I am? | It isn't your fault, and it isn't imaginary. Write it down with date and names, find others, and get advice from legal aid on 15100.
+? What if a custom harms someone? | Respect for people comes before respect for customs. Listen first to those it is done to.
+= Culture | The shared habits and meanings that a group finds so normal that it doesn't see them.
+= Discrimination | Treating people worse because of the group they belong to.
+= Privilege | An advantage that you didn't earn and often don't notice.

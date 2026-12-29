@@ -1,0 +1,119 @@
+# freedom | Freedom | Freedom: making money work while you sleep | Investing and freedom | money
+Financial freedom isn't being rich. It is the point at which the things you own pay for the life you live, so that work becomes a choice. It isn't reached by a trick but by three dials: how much you keep, how it grows, and how long you leave it alone. The third is the strongest and the least exciting.
+%% What it does: Turns today's surplus into tomorrow's time.
+%% Normal operation: Regular, broad, cheap, long, boring.
+%% Upkeep: Once a year. Looking more often makes it worse.
+%% Warning signs: Guaranteed high returns. Secret methods. Hurry. You can't explain it to a twelve-year-old.
+!w Education, not advice. The numbers are examples that you can move, and no return is promised by anyone who is honest. Before you invest, have a buffer, no expensive debt, and health cover. For your own case, ask a SEBI-registered adviser who is paid by you and not by a product.
+
+## fr-comp | compound wide | Growth on growth
+If something grows and the growth itself grows, you get a curve that human intuition can't follow. In the first ten years nearly nothing seems to happen. In the last ten it explodes.
+Put your numbers in. Then drag the start ten years later and look at what's missing.
+Then there's the dark side of the same curve: fees. One or two percent a year sounds tiny and can eat a quarter or a third of the final sum.
+~ The most valuable year is the first one. | It earns the least, and it's the one with the most years behind it.
+^ gt-present
+? What if I start late? | Then you save more and need less growth. The second best day is today, and the curve still helps for twenty years.
+? What if I can only put away a little? | Then practise with a little. The habit is what you're building, and incomes usually rise.
+? What if the assumed return is wrong? | It is. Nobody knows it. Play with a low, a middle and a bad one, and plan so that you survive the bad one.
+= Compound interest | Growth on earlier growth, not only on what you put in.
+= Expense ratio | The yearly fee of a fund, as a share of your money.
+= SIP | A fixed amount invested automatically at regular times.
+
+## fr-kinds | ladder | What you can own
+All investing is one of two things. You __lend__ (deposits, bonds) and get interest and your money back, if the borrower survives. Or you __own__ (shares, land, a business) and get a part of what it earns, or loses.
+There's a law here that nobody has broken for long: __higher expected return, higher risk__. Anyone who offers the first without the second is mistaken or lying.
+Walk up the ladder in the demo.
+| Thing | You are | Can go wrong |
+| Fixed deposit, government savings scheme | A lender to a bank or state | Inflation eats it |
+| Bond | A lender to a state or company | Rates rise, borrower fails |
+| Provident fund (EPF, PPF) | A lender, with tax benefits | Locked for years |
+| Broad share fund | Owner of a slice of hundreds of companies | Can halve and stay down for years |
+| Single share | Owner of a slice of one company | Can go to zero |
+| Flat or land | Owner, landlord, caretaker | Empty, disputed, hard to sell |
+| Gold | Owner of a metal | Pays nothing, moves in long waves |
+| Crypto, options, futures | Mostly a player | Everything, quickly |
+~ The home you live in is mostly a cost that you love, not an investment. | It feels like wealth, and you can't eat a bathroom.
+? What if gold is tradition in my family? | A part is fine as a store and for weddings. Compare making charges and purity, and keep it safe.
+? What if I believe in one company? | Limit it to an amount whose loss you could laugh about in five years.
+? What if I want to start a business instead? | It can be the best investment and is the riskiest one. Test it small, beside your job, with customers who pay.
+= Share | A slice of ownership in a company.
+= Bond | A loan that you give to a state or company.
+= Mutual fund | A pot in which many people's money buys many things together.
+= Index fund | A fund that copies a whole market instead of trying to beat it, usually cheap.
+= Volatility | How much the value jumps around.
+
+## fr-risk | risktime | Risk is mostly a question of time
+Shares can lose half. The Indian index has fallen by 51, 59 and 37 percent in this century. After each fall it came back, though nobody could know that at the time.
+Look at history by holding period. Since 1999, the Nifty 50 with dividends lost money in 22 percent of all one-year periods, in 6 percent of three-year periods, in 0.1 percent of five-year periods, and in none of the seven-year periods up to February 2026. That's one country in one good stretch. Japan's market needed over thirty years to get back to its peak of 1989. So spread it over the world, and never put in money that you'll need soon.
+| You need it in | It belongs in |
+| Up to 3 years | Deposits |
+| 3 to 7 years | Mostly lending, some owning |
+| Over 7 to 10 years | Can be mostly owning, if you can bear a halving |
+~ Your risk tolerance is measured on the way down. | On the way up everyone is brave.
+^ gt-over, gt-frame
+@ Nifty 50 rolling returns, NSE Indices 2026 | https://www.niftyindices.com/Whitepapers/Whitepaper-Journey_of_Nifty50_since_inception_Mar_2026.pdf
+? What if it falls right after I start? | For someone who goes on buying for twenty years, that's good news in an ugly coat.
+? What if I can't sleep? | Then you own too much of it. The right mix is the one that you keep.
+? What if I need it in a crisis? | That's what the buffer is for. People who must sell at the bottom are the ones who lose for good.
+= Diversification | Spreading money over many things, so that no single failure ruins you.
+= Asset allocation | How you divide your money among kinds of investment.
+= Drawdown | The fall from a peak to the lowest point after it.
+= Horizon | How long you can leave the money alone.
+
+## fr-beat | beatmarket | Can you beat the market?
+You, on your phone, against thousands of professionals with faster machines. And even they mostly fail. Over ten years to the middle of 2026, 74 percent of Indian large-company funds did worse than their index. Over five years it was 85 percent. In other groups of funds the picture is more mixed.
+Then there are __futures and options__. SEBI looked at all individual traders: in the year to March 2026, 88 percent lost money. The year before it was 91 percent. The average loss was ₹2.48 lakh.
+Pick your stocks in the demo and compare yourself with a monkey and with the index.
+~ Nobody posts their losses. | You see ten winners in your feed and no trace of the others.
+^ gt-survive, gt-over, gt-regress
+@! SPIVA India, mid-year 2026 | https://www.spglobal.com/spdji/en/documents/spiva/spiva-india-mid-year-2026.pdf
+@! Individual traders in futures and options, SEBI 2026 | https://www.sebi.gov.in/sebi_data/attachdocs/aug-2026/1787233601328.pdf
+? What if I enjoy it? | Then treat it as a hobby with a budget: 5 percent at most, in a separate account, with a written record.
+? What if a course teaches trading for ₹30,000? | Ask for audited accounts of the teacher. Whoever has a machine that prints money doesn't rent it out for ₹30,000.
+? What if a friend made a lot of money? | Good for them. Ask what they'd have said if it had gone the other way, and how many tried.
+= Benchmark | The market average with which an investment is compared.
+= Speculation | Betting on price changes instead of owning something that earns.
+= Active fund | A fund whose manager tries to beat the market, for a higher fee.
+= Futures and options | Contracts on future prices with borrowed force, in which most individuals lose.
+
+## fr-number | freedom | Your freedom number
+How much is enough? A common rough rule says: 25 times your yearly spending. It comes from American data for 1925 to 1995 and thirty years of retirement. For more years, other countries or higher inflation, people take 30 to 35 times. So it's a compass and not a promise.
+Look at what the demo shows: the years to freedom depend less on what you earn than on the __share that you keep__. Someone who keeps half needs fewer than twenty working years in the model. Someone who keeps 10 percent needs well over fifty.
+Freedom also comes in steps, long before the last one.
+- Step 1: One month's buffer. You can say no to one bad thing.
+- Step 2: Six months. You can leave a job.
+- Step 3: No expensive debt. Your income is yours.
+- Step 4: Things you own pay one bill, then two.
+- Step 5: They pay for basic life. Work is optional.
+- Step 6: They pay for the life you want.
+~ Spending less counts twice. | It fills the tank faster, and it makes the tank you need smaller.
+@ Trinity study and its limits | https://en.wikipedia.org/wiki/Trinity_study
+? What if I love my work? | Then you're partly free already. Money still protects you from the day when the work changes or your back does.
+? What if I'd rather live now? | Both. Keep a share for joy without guilt. A life that's only postponed is a bad investment.
+? What if I'll never get to step 6? | Few do, and steps 1 to 3 already change nearly everything that hurts.
+= Financial independence | The point at which what you own can pay for your life.
+= Withdrawal rate | The share of your savings that you spend each year.
+= Passive income | Money that comes in without your hours, after earlier work or saving.
+
+## fr-first | order | The order of operations
+Humans argue about step seven while step one is on fire. The order hardly depends on the country, the income or the fashion.
+Put the steps into the right order in the demo.
+!! From zero to freedom
+1. Know what comes in and what goes out.
+2. Save one month of basic costs.
+3. Get health cover, and term life cover if others depend on you.
+4. Pay off everything that costs more than about 12 percent a year.
+5. Fill the buffer to three to six months.
+6. Take every rupee that an employer adds to your retirement fund.
+7. Invest regularly for goals more than seven years away: broad, cheap, automatic.
+8. Raise the amount with every raise, before you get used to the raise.
+9. Write a will, name nominees, and tell one person.
+10. Look at it once a year and otherwise live.
+~ Automate it on a good day. | Every manual step is a chance for the other you to say "next month".
+^ gt-hot, gt-plan
+? What if a family member needs money at step 2? | Help within what you can lose, and call it a gift in your own head. Loans in families often cost both.
+? What if I inherit or win something? | Do nothing for three months. Put it in a deposit, pay off expensive debt, and be very careful who suddenly calls.
+? What if I'm 50 and at step 1? | The order is the same. Later work, smaller costs and a clear view help more than a risky catch-up.
+= Rebalancing | Bringing your mix of investments back to plan once a year.
+= Fiduciary | An adviser who is legally bound to act in your interest.
+= EPF | Employees' Provident Fund: India's retirement saving for employees, with money from the employer.

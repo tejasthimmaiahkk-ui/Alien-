@@ -1,0 +1,99 @@
+# work | Work | Work: trading hours for a place in the world | Work | money
+Humans spend about 80,000 hours of their lives at work. It pays the rent, and it also gives rhythm, company, pride and sometimes meaning. Choose it with the care that you'd give to choosing a planet, and remember that it's a trade. Both sides must gain.
+%% What it does: Money, structure, people, learning, use.
+%% Normal operation: Useful work, fair pay, decent people, an end to the day.
+%% Upkeep: Update your list of results monthly. Talk about pay yearly. Learn weekly.
+%% Warning signs: Sunday dread every week. No contract. Pay that comes late. Someone else takes the credit.
+
+## wo-find | funnel | Getting hired: a numbers game with people in it
+From outside it looks like an exam. From inside it is a tired person with sixty applications, who wants the problem solved by Friday. Help them.
+Run the funnel in the demo. Notice how much more a recommendation is worth than an online form.
+!! Find work
+1. Pick two or three kinds of job, not twenty.
+2. Read ten adverts for each. Write down what keeps coming up. That is the exam.
+3. Build one piece of proof for the most important point: a project, a sample, a result with a number.
+4. One page of CV: what you did, how well, for whom. Results before duties.
+5. Tell thirty people what exactly you're looking for. One sentence.
+6. Apply early, change three lines for each job, and send a short note to a person and not only to the form.
+7. Write down every application with the date. Ask once after a week.
+8. After each no, ask what was missing. One in five will tell you.
+~ Most jobs are heard about before they're advertised. | Asking people feels like begging, so everyone queues at the form.
+? What if I have no experience? | Make some: help a small shop, an association, a relative's business. A real small thing beats a course.
+? What if they ask me to pay for a job? | A fraud. Always. No deposit, no training fee, no "registration".
+? What if I get forty refusals? | That's within the normal range. Look at where you fall out. No interviews: change the CV. Interviews and no offer: practise talking.
+= CV | One or two pages about what you've done and what came of it.
+= Referral | A recommendation from someone inside a company.
+= Portfolio | A collection of your work that shows what you can do.
+
+## wo-talk | interview flip | The interview
+They want to know three things. Can you do it? Will you do it? Can we stand you? You want to know the same about them.
+For questions such as "Tell me about a time when ...", use four sentences: the situation, your task, what __you__ did, what came of it. Prepare five true stories. They'll fit nearly every question.
+~ Ask them, "What would make you say in a year that this was a great hire?" | Then you hear the real job, which isn't in the advert.
+? What if I don't know the answer? | "I don't know. I'd find out like this ..." is a good answer. Guessing isn't.
+? What if I'm terribly nervous? | Say it once: "I'm a bit nervous because I'd like this job." It helps both sides. Then breathe out slowly.
+? What if they ask about marriage, children or religion? | You don't have to answer. "Is that important for the role?" is polite and clear. Think about whether you want to work there.
+= STAR method | Situation, Task, Action, Result: a simple frame for telling about your work.
+= Probation | A trial period at the beginning, in which both sides can leave more easily.
+
+## wo-pay | negotiate | Talking about pay
+Most employers leave room in the first offer, and most people don't ask. The difference then runs along with every later raise, for decades.
+Play the talk in the demo. The sentence that works best is short, friendly and followed by silence.
+!! Ask for more
+1. Find the market range: three people in similar jobs, two salary sites, one recruiter.
+2. Decide on three numbers: wish, target, walk away.
+3. List three results of yours, with numbers.
+4. Wait until they want you. Then ask.
+5. "Thank you, I'd like to join. Based on ... I had expected X. Can we get there?" Then say nothing.
+6. If the pay is fixed, ask for something else: start date, training, days at home, a review after six months, in writing.
+7. Get everything in writing before you hand in your notice.
+~ Look at the pay that arrives and not at the "cost to company". | The big number includes things that you'll never see.
+^ gt-anchor, gt-frame
+? What if they withdraw the offer because I asked? | Very rare if you were polite. And it would have told you something in time.
+? What if women or others are judged harshly for asking? | It happens. Naming the market and the result, "for the role", helps. So does being asked for by several places.
+? What if I'm happy with the offer? | Ask one friendly question anyway: "Is there some room?" Seven words, thirty seconds.
+= CTC | Cost to company: everything that an employer spends on you, not what you receive.
+= In-hand salary | What really arrives in your account.
+= BATNA | Your best alternative if there's no agreement. The better it is, the calmer you are.
+
+## wo-right | contract wide | Your contract and your rights
+Four new __labour codes__ have been in force in India since 21 November 2025, with central rules since May 2026. States still have to finish theirs, so details differ from place to place.
+- Appointment letter: Everyone must get one, in writing.
+- Minimum wage: For all workers.
+- Hours: 48 a week as the normal limit. Overtime is paid at double the rate.
+- Gratuity: A payment when you leave. Fixed-term workers get it after one year.
+- Provident fund: The pay limit for compulsory membership rose to ₹25,000 a month from 17 September 2026. Your employer pays in as well.
+- Health check: Free every year for workers over 40.
+- Harassment: Every workplace with ten or more people must have an internal committee for sexual harassment. You can complain in writing within three months.
+Sort the clauses in the demo.
+~ Write down your hours and results each week, at home. | You only need it in a dispute, and then it can't be made afterwards.
+@! Labour codes, Press Information Bureau | https://www.pib.gov.in/PressReleasePage.aspx?PRID=2192463
+@! EPF wage ceiling, SCC Online | https://www.scconline.com/blog/post/2026/09/19/epf-scheme-2026-wage-ceiling-raised-to-25000/
+>> Before you start, find out: the minimum wage, normal hours, paid leave, sick pay, notice, whether the job includes health insurance, and which office helps when pay doesn't come.
+? What if my pay doesn't come? | Ask in writing with a date. Then the labour office, free of charge. Legal aid is on 15100. Go together with colleagues.
+? What if I'm asked to resign "voluntarily"? | Sign nothing on the same day. "I'd like to read it at home." Then get advice.
+? What if my boss shouts, insults or touches me? | It isn't part of the job. Write it down with date and witnesses, tell someone, use the internal committee or 181.
+= Appointment letter | A written paper with job, pay, hours and conditions.
+= Gratuity | A sum that the employer pays at the end of longer service.
+= Internal Committee | The body that every larger Indian workplace needs for complaints of sexual harassment.
+= Labour codes | Four Indian laws that replaced 29 older ones on wages, social security, relations and safety.
+
+## wo-good | jobfit | Doing it well, and keeping a life
+To be valued you don't need to be brilliant. Three things carry most careers: __do what you said__, __by when you said it__, __and speak up early when it won't work__. That is so rare that it looks like talent.
+What makes work good isn't mainly the pay, once it's enough. It's some freedom in how you do it, getting better at it, people you like, a use that you can see, and an end to the day.
+Mix a job in the demo and see how it feels after five years.
+!! Your first month in a new job
+1. Ask your boss: "What are the three most important things for me in the first ninety days?"
+2. Write down names, and one thing about each person.
+3. Ask questions while you're new. After three months they cost more.
+4. Find one small thing that annoys everybody, and fix it.
+5. Send a short note every Friday: done, next, stuck.
+6. Don't say "at my old company" more than once a week.
+~ Good work that nobody hears about didn't happen. | It feels like bragging. A short note on Friday isn't bragging.
+? What if I'm sure that I'm not good enough? | Many capable people feel like that, especially in new places. Look at what you've delivered and not at how you feel about it.
+? What if I hate my job? | Ask which part: the tasks, the people, the boss, the pay, the meaning. Often only one is broken. Leave toward something, not only away.
+? What if I'm always reachable? | Say when you are: "I read messages until seven." Then keep to it. People learn quickly what works with you.
+? What if I lose my job? | It's a blow and not a verdict. Papers and money first, then tell people, then routine: up at the same time, three hours of searching, moving, seeing someone.
+^ gt-sunk
+= Impostor feeling | Believing that you don't deserve your success and will be found out.
+= Boundaries at work | Clear limits on time, tasks and tone.
+= Notice period at work | How long you must go on working after you resign.

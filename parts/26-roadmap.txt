@@ -1,0 +1,101 @@
+# roadmap | The roadmap | The roadmap: from the first hour to the last decade | Roadmap | whole
+Here everything comes together, in order. Each stage stands on the one before. You can start anywhere, since you haven't just landed: most of you have been in this body for years. Find the lowest stage where something is still open, and begin there. Tick what's done. The ticks stay in your browser.
+%% How to use it: Lowest open item first. One thing at a time.
+%% What it isn't: A race. People do these at very different ages, and some items won't be yours at all.
+%% Upkeep: Half an hour on the first of each month.
+%% Warning signs: You're working on stage five while stage one is on fire.
+
+## ro-map | roadline wide | The whole route
+Seven stages. The demo shows them as a path, with the open items. Tap a stage to see what belongs to it and to tick it off. The colours show the area: body, mind, people, money, whole.
+? What if I'm forty and have gaps in stage one? | Like nearly everyone. Close them this month. It's quicker the second time, because you know how.
+? What if my life is different? | Cross out what isn't yours. The order of dependence still helps with the rest.
+? What if I finish it all? | Then help somebody with stage one.
+= Dependency | Something that has to be done before something else can work.
+= Milestone | A point that shows that a stage has been reached.
+
+## ro-hour | survival | Stage 1: the first hour, day and week
+You've just woken up in a body. Nothing here is about success. It's about still being here on Sunday.
+!! First hour
+1. Breathe out slowly. Check: am I safe here? Injured? Bleeding?
+2. Drink water. Eat something simple.
+3. Find out where you are, and remember 112.
+4. Find a toilet, clean water and shade or warmth.
+!! First day
+1. Eat two or three times. Move a little. Wash.
+2. Find a safe place to sleep, with a door that locks.
+3. Talk to one friendly person.
+4. Sleep when it gets dark, and set nothing on fire.
+!! First week
+1. Same wake-up time every day.
+2. Learn the food nearby: what's safe, cheap and good.
+3. Know the nearest clinic, pharmacy and police station.
+4. Get a phone number.
+5. Write down each evening: what did the body say, what did I do, did it help?
+Details: [first aid](#fi-first), [your first day](#ar-day), [the body's signals](#bo-signals), [water and ORS](#ea-water), [danger from people](#da-violence).
+? What if I'm in a crisis right now and this is really my week? | Then only this stage counts. Safety, water, food, sleep, one person. 112 for danger, 14416 for the mind, 181 for women, 1098 for children.
+? What if I've no place to sleep? | Ask at the town hall for a night shelter, at places of worship, or call 112. In many Indian cities shelters are free.
+? What if I trust nobody? | Begin with people whose job it is: a doctor, a legal aid lawyer on 15100, a helpline.
+
+## ro-year | firstyear wide | Stages 2 and 3: the first months and the first year
+Now you build the floor: papers, a home, an income, a rhythm. The order matters, because each one opens the next. The demo plans your year. Move the blocks, and it tells you when something is standing on air.
+!! First ninety days
+1. Birth proof, Aadhaar, phone, PAN, bank account, in that order.
+2. A place to live with a written agreement.
+3. Any honest income.
+4. Fixed times for sleep, meals and movement.
+5. First check-up: blood pressure, blood sugar, teeth, vaccines.
+6. Two people whom you see every week.
+!! First year
+1. One month of costs in a second account. Then three.
+2. Health insurance.
+3. No debt that costs more than 12 percent.
+4. One skill, for ninety days, to the point where you can show it.
+5. Seven dishes that you can cook without thinking.
+6. A first aid course.
+7. Passwords, second step, backup.
+8. Voter roll, DigiLocker, health account, nominees.
+~ Boring and complete beats brilliant and half. | A gap in the floor is found by the foot, at night.
+^ gt-plan
+? What if it takes me three years? | Then it takes three years. The floor doesn't mind.
+? What if I've a family to look after as well? | Then the buffer and the health cover come first, and everything else more slowly.
+? What if papers block everything? | Free legal aid on 15100, and one person who comes along to the office. Two are taken more seriously than one.
+
+## ro-long | decades wide | Stages 4 to 7: the decades
+From here on there are many good lives. What they share is that a few things were cared for the whole time while the rest changed.
+| Stage | What usually grows | What must not be dropped |
+| 4. Building, about 20 to 35 | Skill, work, friendships, first savings | Sleep, movement, teeth, old friends |
+| 5. Carrying, about 30 to 55 | Responsibility, perhaps children, peak income | Marriage or closest bond, screening, buffer, yourself |
+| 6. Harvest, about 50 to 70 | Judgement, freedom, passing things on | Muscle, curiosity, new and younger friends |
+| 7. Evening, from about 65 | Time, stories, calm | Balance, hearing, company, papers |
+Look at the demo to see where your hours go. In the middle decades nearly everything is given away. If you know that beforehand, you'll keep one strip for yourself.
+!! Once a year, on the same day
+1. Body: sleep, strength, pulse, check-ups due, teeth.
+2. Mind: what made me heavy, what made me light?
+3. People: who's in the centre, whom did I neglect?
+4. Money: net worth, buffer, fees, insurance, nominees.
+5. Skill: what can I do that I couldn't do a year ago?
+6. Truth: which belief did I change, and what am I still too sure about?
+7. Direction: one thing to begin, one to end, one to go on with.
+~ Every stage thinks that it's the real one and the others are preparation or leftovers. | You only ever see one from inside.
+? What if I don't fit the ages? | Good. Many begin at 45, study at 60 or retire at 40. Look at the "not dropped" column, it's the same for everybody.
+? What if I've lost years to illness, care or a mistake? | The stages don't expire. Start where the floor ends.
+? What if I look back and regret? | Regret is a letter from your values. Read it, answer it with one act, and file it.
+= Annual review | One fixed day a year for looking at the whole of your life.
+
+## ro-conquer | dashboard | Conquer: what winning looks like here
+You came to survive and to conquer. Survive, you know by now. But conquer whom? The others are no enemies, they're sitting in the same kind of body, just as puzzled. What can be conquered is the autopilot: living without looking.
+So here is a dashboard with eight dials. Set them honestly. The demo won't tell you to turn everything up. It looks for the one that holds the others back.
+!! The manual on one page
+1. Sleep at the same time. Everything else stands on it.
+2. Eat plants, move daily, don't smoke, wear the helmet.
+3. Name the feeling, breathe out, then decide.
+4. Ask, "What would I see if I were wrong?"
+5. Call one person who matters. Today.
+6. Keep papers in order and copies elsewhere.
+7. Spend less than comes in, automatically.
+8. Learn something at the edge of what you can do.
+9. Change the loop and not the willpower.
+10. Look up now and then. You're on a wet stone that circles a star, with a warm body and people around you. No alien would believe it.
+? What if I forget all of this? | You will. Then come back to the search field and type one word.
+? What if I only do one thing? | The same wake-up time every day, for thirty days. It pulls more behind it than anything else.
+? What if humans still seem strange to me? | They are. So are you, by now. Welcome.

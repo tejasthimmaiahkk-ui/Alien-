@@ -1,0 +1,89 @@
+# body | The machine | The machine you now live in | Body | body
+A body isn't one thing. It is several systems that share one supply line, blood, and one goal: keeping the inside steady while the outside changes. Biologists call that steadiness homeostasis. If you understand that one idea, most of medicine stops looking like magic.
+%% What it does: Holds temperature, water, salt, sugar and oxygen within narrow limits.
+%% Normal readings: Adult at rest: pulse 60 to 100, breathing 12 to 18 a minute, 36.5 to 37.3 °C, blood pressure 90/60 to 120/80.
+%% Upkeep: Know your own normal numbers. Measure blood pressure at least once a year as an adult.
+%% Warning signs: A number far from your own normal, or any sudden change that you can't explain.
+
+## bo-tour | organs | A tour of the organs
+Tap an organ. Each one has a job, a favourite treatment and a favourite way to be ruined. The same few habits keep turning up on the good side for almost all of them: movement, sleep, plants on the plate, no smoke. That is why ordinary advice sounds so repetitive.
+Think of them as a crew. When one is overloaded the others cover for it, which is kind, and which hides the trouble. A liver or a kidney can lose a lot of its capacity before you feel anything.
+~ Organs fail quietly because they have spare capacity. | No symptom feels like proof of health. It only means that the reserve isn't used up yet.
+@ Vital signs, MedlinePlus | https://medlineplus.gov/ency/article/002341.htm
+? What if I have a family history of an illness? | Write down who had what and at what age, and tell a doctor. It often means that checks should start earlier for you.
+? What if a readout is slightly outside the normal range? | One reading means little. Rest, repeat on another day, and look at the trend. Ranges also differ with age, sex and fitness.
+? What if a clinic offers a "full body" package? | More tests find more harmless oddities, which lead to more tests. Ask a doctor which ones fit your age and risks.
+= Organ reserve | Spare capacity that lets an organ keep working while it is being damaged.
+= Vital signs | Pulse, breathing rate, temperature and blood pressure.
+
+## bo-steady | homeo flip | Steady inside, wild outside
+The control room of your temperature works like a thermostat. Sensors report, a centre in the brain compares the report with a target, and muscles, skin and sweat act on the difference. That is a __balancing loop__, and you have hundreds of them.
+Change the weather in the demo and watch what the body does to stay at 37 °C. Then turn on a fever. The body isn't failing to cool. It has __raised the target__ to make life harder for an infection, which is why you shiver although you are hot.
+Every loop has a limit. Humid heat is dangerous because sweat can't evaporate, so the main tool stops working.
+- Hot: Blood goes to the skin, sweat evaporates, you feel lazy and thirsty.
+- Cold: Blood leaves the skin, muscles shiver, you want to curl up and eat.
+- Out of range: Confusion, stumbling and a stop in sweating or shivering mean that the loop is losing. That is an emergency.
+!w Someone who is very hot and confused, or who faints in the heat, may have heat stroke. Move them to shade, pour water over them, fan them, call 112 or 108. Give drinks only if they are fully awake.
+@ Heatwave first aid, India Meteorological Department | https://mausam.imd.gov.in/raipur/docs/heatwave.pdf
+? What if I have a fever? | Rest, drink, and take off the extra blankets once the shivering ends. 38 °C or more counts as a fever. See a doctor if it lasts, climbs very high, or comes with a stiff neck, rash, confusion or trouble breathing.
+? What if I'm always cold? | It may just be you. If it is new, and comes with tiredness or weight change, ask for a blood test.
+? What if I have to work in the heat? | Start before you are thirsty, drink often, rest in shade, and build up over about a week. New bodies need time to learn to sweat well.
+= Homeostasis | Keeping the inside of the body steady while conditions outside change.
+= Set point | The target value that a control system steers toward.
+= Fever | A deliberate rise in the body's temperature target, usually to fight infection.
+= Heat stroke | Dangerous overheating in which the body can no longer cool itself.
+
+## bo-signals | signals | Reading the signals
+The body has a small vocabulary, so one signal can mean many things. Thirst can feel like hunger, tiredness like sadness, and worry like a stomach ache. Before you believe the first translation, try the cheap ones.
+Pain deserves its own note. It is an alarm, not a damage meter. A paper cut hurts more than high blood pressure ever will. Sudden, severe or strange pain needs attention. Pain that stays for months after the injury has healed is real too, and it is often the alarm system itself that has become oversensitive.
+| Signal | Cheap things to try first | Take it seriously when |
+| Headache | Water, food, dark room, a break from screens | Sudden and the worst ever, after a blow, with fever and stiff neck |
+| Tiredness | Several full nights, daylight, movement | Weeks long, or with weight loss, low mood, breathlessness |
+| Stomach ache | Toilet, plain food, time | Severe, low on the right side, with blood or fever |
+| Dizziness | Sit, drink, eat | With chest pain, slurred speech or fainting |
+| Racing heart | Slow the outward breath, less caffeine | At rest and won't settle, or with pain |
+| Irritation at everyone | Food, sleep, quiet | It lasts for weeks |
+~ New, sudden, severe or strange beats "I'm sure it's nothing". | People don't want to be a bother, and they fear a bill or bad news. Doctors would rather see you early.
+? What if I worry about every sensation? | Then give yourself a rule: note it, wait two days unless it is severe, and see one doctor you trust instead of ten websites.
+? What if a doctor says it's nothing and I still feel it? | Say so clearly: what, since when, what makes it worse, what it stops you doing. Ask what would make them worry, and get a second opinion if needed.
+? What if I feel no signals at all? | Some people don't, and busy people override them. Use clocks instead: drink, eat, move and sleep on a schedule.
+= Referred pain | Pain felt in a different place from its cause, such as an arm hurting because of the heart.
+= Chronic pain | Pain that lasts longer than about three months.
+
+## bo-numbers | mynumbers | Your own instrument panel
+Averages describe crowds. What helps you is your own normal, written down while you are well. Then a change has something to be compared with.
+Count your pulse now with the timer. Two fingers on the thumb side of the wrist, not the thumb itself, because it has its own pulse.
+Blood pressure is the one number that adults should never skip. High pressure has no symptoms in most people, and WHO estimates that about 44 percent of adults who have it don't know. A reading of 140/90 or more on two different days counts as high.
+!! Take a blood pressure reading that means something
+1. No coffee, smoking or exercise in the half hour before.
+2. Empty your bladder, then sit still for five minutes with your back supported.
+3. Feet flat on the floor, legs uncrossed, arm resting at heart height.
+4. Put the cuff on bare skin and don't talk during the reading.
+5. Take two readings a minute apart and write both down with the date.
+~ Keep a one page record: blood group, allergies, medicines, past illnesses, last checks. | It feels like paperwork until a stranger in an emergency room needs exactly that page.
+@ Hypertension, WHO | https://www.who.int/news-room/fact-sheets/detail/hypertension
+? What if my reading is high once? | Don't panic and don't ignore it. Rest, repeat, then measure on a few different days. Above 180/120 with symptoms is an emergency.
+? What if I'm young and feel fine? | Measure anyway. That reading is the baseline for the next fifty years, and it costs nothing at many clinics and pharmacies.
+? What if my smartwatch disagrees with the clinic? | Watches are good at trends and poor at exact values. Use the clinic's number for decisions.
+= Baseline | Your own normal value, measured while you are well.
+= Hypertension | Blood pressure that stays at 140/90 or higher.
+= Systolic and diastolic | The upper and lower blood pressure: when the heart squeezes, and between beats.
+
+## bo-growth | lifespan wide | The body changes on a schedule
+You arrived in one frame of a long film. A human body is rebuilt several times, and each stage has work that is much easier to do then than later. Bones and muscle are the clearest case. You build the store in the first decades and spend it afterwards.
+Drag through the decades. The curves are drawn from the general pattern that doctors describe. They show shape and not your own future, and people vary widely at every age.
+Hormones run much of this. Puberty, the monthly cycle, pregnancy, menopause and slow changes in later life can shift mood, sleep, skin and appetite without anything being wrong with your character.
+- 0 to 12: Fast growth. Safety, play, sleep, vaccines, being talked to.
+- 13 to 19: The body is rebuilt and the brain is still wiring its brakes. More sleep needed, 8 to 10 hours.
+- 20 to 35: Peak store of bone and muscle. Habits set now run for decades.
+- 36 to 55: Silent risks begin to show in numbers. Checks matter.
+- 56 and on: Strength and balance decide independence. Muscle responds to training at any age.
+~ Strength is a savings account for old age. | The payout is forty years away, and the mind discounts far-off rewards heavily.
+^ gt-present
+@ About sleep, CDC | https://cdc.gov/sleep/about/
+? What if I'm starting late? | Then start small. Muscle, fitness and lungs all improve after a start in later life. The gain is largest for people who come from nothing.
+? What if my development didn't follow the schedule? | Bodies differ, and the calendar in the books is an average. See a doctor if something has stopped, reversed or worries you.
+? What if I'm caring for someone at a different stage? | Judge them by their stage and not by yours. A teenager who sleeps late and a grandparent who eats little are both running different software.
+= Puberty | The years in which a child's body becomes able to reproduce, driven by hormones.
+= Menopause | The end of monthly periods, usually around the age of 50, with changes in hormones.
+= Peak bone mass | The largest store of bone that a person builds, usually by about the age of 30.

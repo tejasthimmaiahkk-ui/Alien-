@@ -1,0 +1,119 @@
+# eat | Food | Fuel: what to put in the body | Food | body
+This body runs on other living things, taken apart and cooked. It needs a few large supplies, about thirty tiny ones, and water. No single food has all of them, so the oldest rule is also the best one: eat many different things, mostly plants, in ordinary amounts.
+%% What it does: Energy, building material, and food for the microbes that live in your gut.
+%% Normal operation: Two or three meals a day, mostly plants, enough protein, water when thirsty.
+%% Upkeep: Cook several times a week. Shop from a list. Eat with other people when you can.
+%% Warning signs: Weight changing without intent, always tired, food taking over your thoughts. See a doctor.
+
+## ea-plate | plate | One plate, for one day
+India's National Institute of Nutrition has drawn a plate for a full day. Notice how much of it is vegetables and how small the pile of rice or roti is compared with what most people serve. In the usual Indian diet, cereals give 50 to 70 percent of the energy. The advice is about 45.
+Build a meal in the demo. It doesn't count calories. It checks whether the groups are there, because variety is the part that people miss.
+| Group, raw weight for a 2,000 kcal day | Vegetarian | With meat |
+| Cereals and millets | 250 g | 260 g |
+| Pulses | 85 g | 55 g |
+| Meat or chicken |  | 70 g |
+| Milk or curd | 300 ml | 300 ml |
+| Vegetables, leafy ones included | 400 g | 400 g |
+| Fruit | 100 g | 100 g |
+| Nuts and seeds | 35 g | 30 g |
+| Oils and fats | 27 g | 27 g |
+Your own needs depend on size, age, work, pregnancy and health. The proportions are what travels from body to body.
+~ Half the plate is vegetables and fruit. | Starch is cheap, filling and everywhere. Vegetables need washing and cutting, so they shrink to a spoonful.
+>> The food changes, the pattern stays: plenty of vegetables and fruit, whole grains, beans or other protein, nuts, a little good oil. WHO asks everyone over ten for at least 400 g of fruit and vegetables and 25 g of fibre a day.
+@ Dietary Guidelines for Indians, ICMR-NIN | https://www.nin.res.in/dietaryguidelines/pdfjs/locale/DGI24thJune2024fin.pdf
+@ Healthy diet, WHO, January 2026 | https://www.who.int/news-room/fact-sheets/detail/healthy-diet
+? What if I hate vegetables? | You probably hate them boiled. Try them roasted, in a dal, in an omelette, with lemon and salt. A new taste often needs ten tries.
+? What if I'm vegetarian or vegan? | It works well with some care. Pulses with grains cover protein. Vitamin B12 is almost only in animal foods, so vegans need a supplement or fortified food, and vegetarians should have it checked.
+? What if money is short? | Dal, eggs, seasonal vegetables, bananas, peanuts, curd and millets are among the cheapest good foods. Packaged snacks cost more for less.
+? What if I need to change my weight? | See a doctor or dietitian and skip the internet plans. Slow changes to what you eat every day last. Crash diets hurt and usually come back.
+= Macronutrients | The nutrients needed in large amounts: carbohydrate, protein and fat.
+= Micronutrients | Vitamins and minerals needed in tiny amounts, about thirty of them.
+= Fibre | The part of plants that you can't digest, which feeds gut microbes and slows sugar.
+= Pulses | Dried beans, lentils and peas.
+= Millets | Small hardy grains such as ragi, jowar and bajra, rich in fibre and minerals.
+
+## ea-jobs | nutrients flip | What each nutrient is for
+People argue about food as if it were a religion. It is easier to think of it as a supply list. Take one supply away in the demo and see what the body would complain about, and how long it takes.
+- Carbohydrate: Quick and medium fuel, mainly for the brain and hard work. Best from whole grains, pulses, fruit and roots.
+- Protein: Building material for muscle, skin, enzymes and defence. Spread it over the day.
+- Fat: Cell walls, hormones, and the carrier for vitamins A, D, E and K. Best from nuts, seeds, fish and plant oils.
+- Fibre: Food for your microbes. Keeps things moving and sugar steady.
+- Iron: Carries oxygen. Shortage is very common in India, above all in women and children. Tea with meals blocks some of it, lemon helps.
+- Vitamin D: Mostly from sunlight on skin. Low levels are common even in sunny countries.
+- Vitamin B12: Nerves and blood. Low in many vegetarians.
+- Iodine: For the thyroid. This is why salt is iodised.
+~ Tiredness is often a shortage and not a character flaw. | A blood test needs an appointment. Blaming yourself needs nothing.
+? What if I just take a multivitamin? | It can fill a tested gap. It can't replace food, and large doses of some vitamins and iron do harm. Test first, then fix what is missing.
+? What if I want to build muscle? | Ordinary food with enough protein, strength training and sleep. India's guidelines advise against protein powder as a routine.
+? What if I'm pregnant or planning to be? | Needs change, and folic acid matters even before pregnancy. See a doctor early.
+= Protein | Chains of amino acids that build and repair the body.
+= Anaemia | Too little healthy red blood to carry oxygen, often from lack of iron.
+= Vitamin B12 | A vitamin for nerves and blood, found almost only in animal foods and fortified foods.
+= Iodised salt | Salt with added iodine, which protects the thyroid.
+
+## ea-sugar | glucose | Why the same food can hit differently
+When starch or sugar arrives, blood sugar rises. The pancreas releases insulin, which lets cells take the sugar in, and the level falls again. That is another balancing loop.
+The speed matters. A sweet drink arrives like a flood. Beans, vegetables and nuts let the same amount in slowly. Fibre, protein, fat and a walk after eating all flatten the hill. In people whose cells respond badly to insulin, the hill stays high, and over years that damages blood vessels, eyes, nerves and kidneys. This is type 2 diabetes, and it is common in India at younger ages and lower weights than elsewhere.
+~ A short walk after a meal does more than most supplements. | It is free, so nobody advertises it.
+? What if I feel sleepy after lunch? | Large, starchy, fast meals do that. Try less rice, more dal and vegetables, and ten minutes on your feet.
+? What if diabetes runs in my family? | Ask for a blood sugar test early and repeat it as the doctor advises. Moving more and keeping your waist down lowers the risk a lot.
+? What if I only drink fruit juice? | Juice is fruit without the brake. Eat the fruit.
+!w Always thirsty, passing a lot of urine, losing weight, or wounds that won't heal can be diabetes. Get a blood sugar test this week.
+= Insulin | The hormone that lets cells take sugar out of the blood.
+= Insulin resistance | Cells responding weakly to insulin, so sugar stays high in the blood.
+= Type 2 diabetes | Lasting high blood sugar because insulin works badly or is too scarce.
+= Glycaemic response | How far and how fast a food raises blood sugar.
+
+## ea-water | water flip | Water, salt and what leaves you
+About 60 percent of this body is water. It leaves through breath, sweat, urine and tears all day. There is no magic number of glasses, because it depends on heat, work, size and food. Your body has an excellent gauge, thirst, and an even simpler one: pale yellow urine is fine, dark means drink.
+Two situations beat the gauge. In strong heat and hard work, drink before you feel it. With diarrhoea or vomiting you lose salt as well as water, and plain water isn't enough. That is what __oral rehydration salts__ are for. They cost almost nothing and they have saved more lives than most medicines.
+!! Use ORS when fluids are being lost
+1. Use a sealed packet and exactly the amount of clean water written on it, usually one litre.
+2. Stir until clear. Taste it. It should be no saltier than tears.
+3. Take small sips often. After vomiting, wait ten minutes and go on slowly.
+4. Throw away what is left after 24 hours and mix a fresh litre.
+5. Keep eating, and keep breastfeeding a baby.
+6. See a doctor for blood in the stool, a high fever, no urine, sunken eyes, great sleepiness, or in a small child any sign of drying out.
+~ Drinks sold as "ORS" that are really sweet juice are not ORS. | The label borrows the name. Look for "WHO formula" on a packet from a pharmacy.
+@ Diarrhoeal disease, WHO | https://www.who.int/News-Room/Fact-Sheets/Detail/Diarrhoeal-Disease
+? What if I drink a lot of water, is more better? | No. Extreme amounts in a short time dilute the salt in your blood, which is dangerous. Drink to thirst, plus some extra in heat.
+? What if tap water is all I have? | Bring it to a rolling boil, let it cool covered, and store it in a clean container with a narrow mouth. Filters help if they are maintained.
+? What if I forget to drink? | Tie it to something: on waking, with each meal, at every return to your desk.
+= Oral rehydration salts | A measured mix of sugar and salts that lets the gut absorb water during diarrhoea.
+= Electrolytes | Salts in the body fluids, such as sodium and potassium, that nerves and muscles need.
+= Dehydration | Having lost more water than the body can spare.
+
+## ea-label | label | Reading a packet like a detective
+The front of a packet is advertising. The back is evidence. Three habits are enough.
+Read the __ingredients__ first. They are listed by weight, so the first three are most of the food. Sugar often hides under several names to stay out of the first place. Then find the column __per 100 g__, because serving sizes are chosen to look small. Then compare two similar products and take the better one.
+The demo gives you two packets with honest backs and cheerful fronts.
+- Sugar: Under 5 g per 100 g is low. Above 22 g is high.
+- Salt: Under 0.3 g per 100 g is low. Above 1.5 g is high. To turn sodium into salt, multiply by 2.5.
+- Fat: Look at saturated fat, and avoid anything with partially hydrogenated oil or vanaspati.
+- Daily limits from WHO: Less than 5 g of salt, and less than about 50 g of free sugars, better 25 g.
+~ "No added sugar", "baked", "multigrain" and "immunity" describe the marketing. | Reading the front takes one second and the back takes twenty.
+^ gt-halo
+? What if the packet has fifteen ingredients that I don't know? | Then it is probably ultra-processed. Not poison, and not a daily food.
+? What if only the serving is printed? | Do the sum: value divided by serving in grams, times 100.
+? What if a green dot is on it? | In India it only says vegetarian. A bag of sugar has one too.
+= Free sugars | Sugar added to food, plus the sugar in honey, syrups and juice.
+= Saturated fat | A type of fat, solid at room temperature, that raises harmful cholesterol when eaten in excess.
+= Trans fat | A damaged fat from partial hydrogenation that harms the heart even in small amounts.
+= Per 100 g | The column on a food label that makes different products comparable.
+
+## ea-cook | cookplan wide | Learn to cook seven things
+A human who can cook is healthier, richer and more welcome. You don't need recipes. You need one pattern: a grain, a pulse or other protein, two vegetables, a fat, something sour, something fresh.
+Spin the pattern in the demo and you have a month of dinners. Then practise the seven basics until they are boring: rice, dal, a dry vegetable, an egg or paneer, a curd dish, a soup, and one dish to be proud of.
+!! Cook a week in two hours
+1. Choose two grains, two pulses, five vegetables and one fresh thing for the week.
+2. Buy from the list, after eating.
+3. Soak pulses the night before.
+4. Cook the pulses and one grain, and cut the vegetables.
+5. Cool everything fast, in flat boxes, within two hours.
+6. Label the boxes with the date. Fridge food lasts about three days. Freeze the rest.
+7. On each day, heat one box until it steams and add one thing that is fresh.
+~ The hard part of cooking is deciding, not cooking. | At eight in the evening nobody can plan. Decide on Sunday.
+? What if I have only one burner? | One pot meals: khichdi, pulao with vegetables, soup, pasta with beans, eggs with everything.
+? What if I burn things? | Lower the heat, stay in the kitchen, and set a timer. High heat is for water and for very few other things.
+? What if I live in a hostel? | An electric kettle and a rule help: fruit, nuts, curd, sprouts, boiled eggs and oats cover the gaps that the mess leaves.
+= Batch cooking | Cooking a large amount once and eating it over several days.

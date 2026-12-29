@@ -1,0 +1,112 @@
+# repair | Repair | Repair: first aid, illness, doctors, medicine | First aid and illness | body
+Bodies break. Most breaks repair themselves if you don't get in the way. A few need action within minutes, and nobody can look things up then. Read the first topic now, before you need it, and practise the movements once with a cushion.
+%% What it does: Keeps someone alive until professionals arrive, and gets you good care.
+%% Emergency in India: 112 for everything. 108 for an ambulance in most states.
+%% Upkeep: Take a real first aid course once. Repeat every two or three years.
+%% Warning signs: Not breathing, heavy bleeding, chest pain, stroke signs, blue lips, can't be woken.
+
+## fi-first | firstaid wide | First aid: the first five minutes
+Three questions decide everything. Is it safe for me to go near? Do they answer? Do they breathe normally? Everything else follows from that.
+Calling is part of the treatment. If you are alone, put the phone on speaker beside you. Tell them where, what, how many people, and how they are, and stay on the line until they say you can go.
+!! Someone lies there and doesn't answer
+1. Look for danger first: traffic, electricity, gas, water, fire. A second victim helps nobody.
+2. Tap the shoulders and shout. No answer: shout for help and call 112 on speaker.
+3. Tilt the head back, lift the chin, and look for normal breathing for no more than ten seconds. Gasping isn't breathing.
+4. If they breathe, roll them on their side and keep checking.
+5. If they don't, put the heel of your hand on the lower half of the breastbone and the other hand on top.
+6. Push 5 to 6 cm down, straight arms, about 120 times a minute. Let the chest come all the way up each time.
+7. Swap with someone every two minutes. Don't stop until help takes over or the person moves.
+8. If there is a defibrillator (AED), switch it on and do what it says.
+| Problem | Do | Never |
+| Heavy bleeding | Press hard on the wound with cloth and don't lift to look | Pull out something that is stuck in it |
+| Burn | Cool running water for 20 minutes, rings off, cover with cling film | Ice, butter, toothpaste, bursting blisters |
+| Choking, can't speak | 5 hard blows between the shoulder blades, then 5 inward and upward thrusts above the navel, repeat | Blind fingers in the throat |
+| Seizure | Clear the space, soft thing under the head, time it. Over 5 minutes: 112 | Hold them down, put anything in the mouth |
+| Snakebite | Keep still, take off rings, go to a hospital fast | Cut, suck, tie off, visit a healer first |
+| Animal bite or scratch | Wash with soap and running water for 15 minutes, vaccine the same day | Wait for signs of rabies |
+| Electric shock | Cut the power first | Touch them while the current is on |
+| Broken bone | Support it as you find it | Straighten it |
+~ Most people who could help stand and film. | Everybody waits for somebody better. Point at one person and say, "You, in the red shirt, call 112."
+^ gt-group
+@ Hands-only CPR for lay people in India, IRC guideline | https://pmc.ncbi.nlm.nih.gov/articles/PMC5702999/
+@ Rabies, WHO | https://www.who.int/news-room/fact-sheets/detail/rabies
+? What if I break a rib while pushing? | Ribs heal. A heart that has stopped doesn't. Go on.
+? What if I'm afraid of being blamed? | In India the Good Samaritan rules protect people who help at an accident. You can't be forced to give your name or to pay.
+? What if I can't remember any of it? | Call 112 and press hard and fast in the middle of the chest. The person on the phone will talk you through it.
+? What if it is a baby or a child? | The order is the same with gentler force. For a baby use two fingers. A course shows it properly.
+= CPR | Pushing on the chest to move blood when the heart has stopped.
+= AED | A machine that checks a heartbeat, speaks to you, and gives a shock if one is needed.
+= Recovery position | Lying on the side so that the airway stays open.
+= Good Samaritan | Someone who helps a stranger in an emergency, protected by law in India.
+
+## fi-fast | strokeclock flip | Two illnesses with a stopwatch
+__Stroke__ and __heart attack__ kill tissue by the minute, and both have treatments that work only early. Humans lose the hours to politeness and hope.
+For a stroke think FAST. Face hangs on one side. Arm can't be held up. Speech is slurred or strange. Time to call. Even if it goes away after ten minutes, go. That was a warning.
+A heart attack is often not the clutching scene from films. It can be pressure, tightness or burning in the chest, jaw, arm, back or upper belly, with sweat, nausea or breathlessness. Women, older people and people with diabetes more often have the quiet kind.
+~ Write down the time when it began. | It decides which treatment is allowed, and the family will be asked for it at the worst moment.
+@ Stroke symptoms, NHS | https://www.nhs.uk/conditions/stroke/symptoms/
+? What if it's only acidity? | Then you lose an evening. If it's a heart attack, waiting loses the muscle. Chest discomfort with sweat or breathlessness is always a call.
+? What if the hospital is far? | Call 108 and ask for the nearest one that treats strokes or heart attacks. The nearest building isn't always the right one.
+? What if they refuse to go? | Say, "I hope I'm wrong. Humour me." Then call.
+= Stroke | Blood supply to part of the brain is blocked, or a vessel bursts.
+= Heart attack | Blood supply to part of the heart muscle is blocked.
+= FAST | Face, Arm, Speech, Time: the quick check for a stroke.
+
+## fi-ill | fever | When you are simply ill
+Most infections are viral and end by themselves. The body raises its temperature on purpose, because many germs do worse in the heat. Your job is water, rest, simple food and patience, and to know the signs that change the plan.
+What surprises new humans is how long normal takes.
+| Illness | Usual length |
+| Sore throat | About a week |
+| Common cold | About two weeks |
+| Cough after a cold | Three to four weeks |
+| Stomach bug | One to three days |
+Play four days of a fever in the demo and decide each morning what to do.
+!w Go to emergency care for trouble breathing, blue or grey lips, a stiff neck with fever, confusion, a fit, a rash that doesn't fade under a glass, no urine all day, or if someone suddenly gets much worse. In a baby under three months, any fever is urgent.
+~ In India, a fever that lasts more than two or three days needs a test, not a guess. | Dengue, malaria and typhoid begin like flu. The dangerous phase of dengue often starts just when the fever falls.
+? What if I must work? | You will work badly and infect the others. One day in bed early often saves three later.
+? What if I want to bring the fever down? | Only if it makes you miserable. Take the medicine exactly as the packet says. With possible dengue avoid ibuprofen and aspirin, because they can cause bleeding.
+? What if it comes back again and again? | A pattern deserves a doctor: fevers that return, weight loss, night sweats, or a cough of more than two weeks, which in India needs a test for tuberculosis.
+= Virus | A tiny particle that copies itself inside cells. Antibiotics don't work on it.
+= Bacterium | A single-celled living thing. Some cause disease, and antibiotics can kill many of those.
+= Sepsis | A life-threatening overreaction of the body to an infection.
+
+## fi-meds | resist wide | Medicines, and why antibiotics are different
+A medicine is a poison at a dose where the good outweighs the harm. That is why the dose, the time between doses and the mix matter.
+Antibiotics are special, because misuse hurts other people as well. When you take one without need, or stop halfway in a real infection, the weak bacteria die and the tough ones inherit the place. Do that across a country and common infections become untreatable. India has one of the worst problems of this kind on the planet.
+Run a course in the demo. Then stop early, or take it for a virus.
+!! Take any medicine safely
+1. Know its generic name, what it is for, how much, how often, before or after food, and for how long.
+2. Tell the doctor and the pharmacist about everything else you take, about allergies, and about pregnancy.
+3. Check the expiry date and the seal, and ask for a bill.
+4. Set an alarm for the doses. If you miss one, don't double the next.
+5. Watch for a rash, swelling or trouble breathing. That means stop, and call for help.
+6. Don't stop long-term medicine on your own because you feel well. You feel well because of it.
+7. Never share, never reuse old antibiotics, and keep all of it away from children.
+~ Ask for the generic name. | The brand is what gets advertised. The same substance can cost a fraction at a Jan Aushadhi store.
+@! Jan Aushadhi, Press Information Bureau | https://www.pib.gov.in/PressReleasePage.aspx?PRID=2311044
+? What if the pharmacist offers something stronger without a prescription? | Say no. Ask what is wrong first, and who has decided it.
+? What if herbal means safe? | No. Plants make strong chemicals. Some herbal products contain hidden steroids or heavy metals, and some disturb other medicines.
+? What if I feel better on day two of an antibiotic? | Finish it as the doctor told you. If you think you should stop, phone and ask.
+= Generic medicine | The same active substance sold under its scientific name, usually much cheaper.
+= Antibiotic | A medicine against bacteria. It does nothing against viruses.
+= Antibiotic resistance | Bacteria surviving a medicine that used to kill them.
+= Side effect | An unwanted effect of a medicine.
+= Placebo effect | Feeling better because you were treated, whatever was in the treatment.
+
+## fi-care | carepath | Finding your way through the health system
+In India there are two systems side by side. The public one is cheap or free and often crowded. The private one is quick and can cost more than a house. Knowing the door saves money and time.
+- Local health centre or general physician: Start here for nearly everything. One doctor who knows you beats five who don't.
+- Government hospital: For tests, specialists and surgery at low cost. Go early in the day with ID and old reports.
+- Specialist: On the advice of the first doctor, not of a search engine.
+- Emergency room: For things that can't wait until tomorrow.
+- Phone consultation: eSanjeevani, the government service, for simple questions and refills.
+Get insurance and an __ABHA__ number before you need them. ABHA is a 14-digit health account that links records, and nothing is shared without your consent.
+~ Ask for the estimate in writing, and ask what happens if you do nothing. | People feel that questions are rude to a doctor. Good doctors like them.
+@! ABHA, Press Information Bureau | https://www.pib.gov.in/PressReleasePage.aspx?PRID=2281466
+>> Find three facts on day one: the emergency number, how to register with a family doctor, and what is covered. Bring vaccine records and prescriptions with generic names.
+? What if I'm told to have surgery soon? | Unless it's an emergency, get a second opinion. It is normal, and it is your right to take your reports with you.
+? What if I can't pay in an emergency? | Hospitals must give emergency first care and can't turn you away to die. For road accidents there is a cashless scheme for the first seven days, up to ₹1.5 lakh, through 112.
+? What if I'm searching my symptoms at 2 AM? | The internet answers every ache with cancer. Write the symptom down, check it against the warning signs above, and call a doctor in the morning.
+^ gt-avail
+= ABHA | A free 14-digit health account number in India that links your records with your consent.
+= Second opinion | Asking another doctor to look at the same facts.

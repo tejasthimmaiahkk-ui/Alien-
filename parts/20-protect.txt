@@ -1,0 +1,123 @@
+# protect | Protection | Protection: debt, insurance, thieves | Financial safety | money
+Before you build a tower, stop the ground from sliding. Four things sweep humans away financially: an illness, a lost job, an expensive debt and a clever thief. Each one has a wall that you can build beforehand. The walls are boring, cheap and far more important than any clever investment.
+%% What it does: Keeps one bad month from becoming ten bad years.
+%% Normal operation: 3 to 6 months of costs in reserve, no expensive debt, health and life covered.
+%% Upkeep: Check cover and nominees yearly, credit report yearly, passwords after every leak.
+%% Warning signs: Only paying the minimum. Loans for groceries. Hurry on the phone.
+
+## pr-buffer | shock wide | The buffer: buying calm
+An emergency fund is money that waits for bad luck. It isn't an investment, and it isn't supposed to grow. It turns a catastrophe into a nuisance.
+Start with one small goal: one month's food and rent. Then three months, and six if your income is uncertain or others depend on you.
+Two people meet the same five years in the demo. One has a buffer. Everything else is equal.
+!! Build the buffer
+1. Add up what you must spend in one month. That is your unit.
+2. Open a second account without a card in your wallet.
+3. Set an automatic transfer for payday, however small.
+4. Send windfalls there: bonus, gift, tax refund.
+5. Use it only for things that are unexpected, necessary and urgent. All three.
+6. Refill it before you go back to other goals.
+~ Everyone calls it unlikely. | Each single disaster is unlikely. That at least one comes in ten years is nearly certain.
+? What if I have debts too? | First one month's buffer, then the expensive debt, then the rest of the buffer. Without the first month, every flat tyre becomes new debt.
+? What if it feels like dead money? | You're buying the ability to say no: to a bad boss, a bad flat, a bad loan.
+? What if my family borrows it? | Keep it quiet. "I have some savings" is heard as "you can have some".
+= Emergency fund | Money set aside for things that are unexpected, necessary and urgent.
+= Windfall | Money that you didn't expect.
+
+## pr-debt | snow | Debt: renting money
+Borrowing brings the future to the present, and the future sends a bill. Sometimes that's sensible: a home at a fair price, training that raises your income, a tool for your trade. Often it is a party that you pay for in March.
+What decides is the yearly rate. A credit card balance in India can cost around 40 percent a year. At that rate it doubles in about two years, while you pay the minimum and feel responsible.
+Pay the debts off in the demo in both orders. The highest rate first is cheaper. The smallest first feels better and more people stay with it. The difference is often smaller than people think.
+| Kind | Typical character | Rule |
+| Home loan | Long, lower rate, secured by the house | Keep the instalment under about a third of income |
+| Education loan | Can pay off | Look at real salaries after the course |
+| Vehicle loan | The thing loses value | Short, and with a large down payment |
+| Personal loan | Expensive | Only instead of something worse |
+| Credit card balance | Very expensive | Pay the full amount each month, automatically |
+| Instant loan app | Often predatory, sometimes criminal | Don't. Check the RBI list if you must |
+~ Ask for the total that you'll pay back, in rupees. | Sellers speak only about the monthly instalment, because it's small.
+^ gt-present, gt-frame
+? What if I can't pay this month? | Call before the date, not after. Ask for more time or a lower instalment, in writing. Silence costs the most.
+? What if collectors threaten me? | They may not threaten, shout, call at night or phone your contacts. Record it, complain to the lender, then to the RBI ombudsman, and call 1930 or 112 for threats.
+? What if a friend asks me to guarantee a loan? | You're taking the loan, without the money. If you couldn't pay it for them, say no.
+= Interest | The price of borrowed money, or the reward for lent money.
+= APR | The yearly cost of a loan with fees included, the only number worth comparing.
+= EMI | A fixed monthly payment for a loan.
+= Minimum due | The smallest card payment that avoids a penalty and keeps you in debt for longest.
+= Collateral | Something that the lender may take if you don't pay.
+
+## pr-score | score | The number that others see
+Lenders ask bureaus how you behaved before. In India the answer is a number between 300 and 900. Above about 750, loans get easier and cheaper.
+It is mostly made of two habits: paying on time, always, and not using all the credit that you have.
+You may have one full report a year for free from each bureau. Get it, and look for loans that you never took. Errors must be answered within 30 days.
+~ Checking your own report doesn't lower it. | People confuse it with a lender's check, so they never look, and fraud stays there for years.
+@! Free yearly credit report, Equifax India | https://www.equifax.co.in/en/help/
+? What if I have no history at all? | That isn't bad, only unknown. A small card that you pay off in full each month, or a small loan against a deposit, builds it slowly.
+? What if my score is bad? | Pay what is overdue, bring card use down, wait. It heals in months and years. Companies that promise to repair it in a week sell air.
+? What if I never borrow? | Then you hardly need it, except perhaps for a home one day.
+= Credit score | A number that sums up how reliably you've paid debts.
+= Credit utilisation | The share of your credit limit that you use. Below about 30 percent looks healthy.
+= Settlement | Paying less than you owe to close a debt, which marks your report for years.
+
+## pr-insure | insurance | Insurance: many pay, few are saved
+Insurance is a bad deal on average, by design. You pay more than you'll get back. That's fine, because you aren't buying profit. You're buying off the disasters that you couldn't carry.
+So the rule is simple: insure what would ruin you, and carry small things yourself.
+- Health: First of all, for everyone. Compare room limits, waiting periods, co-payment and hospitals near you.
+- Life: Only if others live on your income. A plain __term__ policy, several times your yearly income.
+- Vehicle, third party: Compulsory.
+- Home and accident: Often cheap and forgotten.
+- Phones, trips, gadgets: Usually no.
+- Policies that mix insurance and investment: Hard to compare, high fees, often neither fish nor fowl.
+Individual health and life policies have had no GST since 22 September 2025.
+~ Tell the insurer everything about earlier illnesses. | A hidden one saves a little now and gives them a reason to refuse later.
+@! GST on insurance, Department of Financial Services | https://financialservices.gov.in/beta/sites/default/files/2025-12/FAQs-Impact-of-GST-exemption-on-Individual-Insurance-policies.pdf
+? What if my employer covers me? | Good, and it ends with the job, often just when you're ill or old. Have a small one of your own as well.
+? What if a claim is refused? | Ask for the reason in writing. Then the insurer's complaints officer, then the insurance ombudsman, free of charge.
+? What if I'm young and healthy? | That's when it's cheapest, and waiting periods run while you don't need it.
+= Premium | What you pay for insurance.
+= Deductible | The part of a loss that you pay yourself before the insurance pays.
+= Term insurance | Life insurance that pays only if you die within the term. Simple and cheap.
+= Waiting period | Time at the beginning during which certain illnesses aren't covered.
+= Sum insured | The most that a policy will pay.
+
+## pr-scam | scamphone wide | Thieves with a script
+Thieves no longer break in. They call. The story changes every month and the skeleton never does: a __shock__ or a __prize__, then __hurry__, then __secrecy__, then an __action__: an OTP, an app, a transfer.
+Answer six calls in the demo. Intelligent people fall for these every day, because the trick works on feelings and not on intelligence.
+"Digital arrest" doesn't exist. No police officer, judge or tax office arrests anyone by video call or takes money to let you go.
+!! When you suspect a fraud
+1. Hang up. You don't have to be polite, and you don't have to prove anything.
+2. Breathe out. Tell somebody near you what has just happened, aloud.
+3. Call the company or office on the number from its own site or your card.
+4. If money has gone: call 1930 at once and then your bank. The first hour counts most.
+5. Report at cybercrime.gov.in and keep screenshots, numbers and times.
+6. Change the passwords, starting with email, and remove any app that they had you install.
+7. Tell others. Shame is what the thieves count on.
+From 1 January 2027, new rules of the RBI give some small victims part of the loss back if they report within five days. Look at your bank's page for the conditions.
+~ Agree on a family password for emergencies. | Voices can be copied from a few seconds of video, and nobody asks their own mother for a password.
+^ gt-hot, gt-group
+@! Digital arrest and 1930, Press Information Bureau | https://www.pib.gov.in/PressReleasePage.aspx?PRID=2355644
+@! Compensation rules, Reserve Bank of India | https://www.rbi.org.in/scripts/FS_PressRelease.aspx?prid=63011&fn=2754
+? What if they know my name, address and Aadhaar number? | That proves only that data leaks. It's no sign that they're genuine.
+? What if I've already given the OTP? | Call the bank and 1930 now, block the card and UPI, and then change passwords. Minutes count.
+? What if my old father is being called? | Practise with him: "I'll call you back." One sentence is enough. Elders can also get help on 14567.
+= Phishing | Messages that pretend to be from someone you trust to get your data.
+= OTP | A one-time code that proves it's you. Whoever has it is you.
+= Money mule | Someone whose account is used to pass on stolen money, which is a crime even if they didn't know.
+= Two-factor authentication | A second proof besides the password, such as a code or a key.
+
+## pr-digital | locks flip | Locks for your second body
+You have a second body made of data: email, bank, photos, conversations. Its heart is your email account, because every other password can be reset through it.
+Set the locks in the demo and see how long an attack takes.
+- Passwords: Long and different everywhere. A manager remembers them.
+- Second step: On for email, bank and messages. An app or a key is better than SMS.
+- Updates: The same day. Most break-ins use holes that were closed months ago.
+- Backups: Three copies, two kinds, one somewhere else.
+- Links: Type the address yourself.
+- Permissions: A torch app doesn't need your contacts.
+~ The security question "mother's maiden name" is on a social network. | Give a false answer and store it in the manager.
+@ Cyber security tips, CERT-In | https://csk.gov.in/pdf/awarness/CSC-Cyber-Safety-Tips.pdf
+? What if an old account was leaked? | Change it everywhere you used the same password. That's exactly what thieves try first.
+? What if I lose my phone? | Lock it from another device, call your operator to block the SIM, tell the bank. In India you can also block the phone itself through the Sanchar Saathi portal.
+? What if someone has intimate pictures of me and threatens me? | Don't pay, since it never stops. Keep the proof, tell someone you trust, report on 1930 and cybercrime.gov.in. You did nothing wrong, and there are services that help to take pictures down.
+= Password entropy | How hard a password is to guess, mostly a matter of length.
+= Encryption | Scrambling data so that only those with the key can read it.
+= Backup | A second copy of your data somewhere else.

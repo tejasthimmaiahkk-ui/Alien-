@@ -1,0 +1,87 @@
+# home | Shelter | Shelter: a place to put the body | Home | people
+A home is a machine that keeps rain, heat, thieves and mosquitoes out, and lets you sleep. It costs humans more than anything else they buy. It also has several systems that can kill you, and nobody shows you where the switches are.
+%% What it does: Weather, safety, sleep, storage, privacy.
+%% Normal operation: Rent below about a third of income, dry walls, working locks, clear exits.
+%% Upkeep: Gas hose and drains yearly, filters quarterly, one hour of cleaning a week.
+%% Warning signs: Gas smell, warm sockets, flickering lights, damp walls, cracks that grow.
+
+## ho-find | flatscore | Finding a place without being cheated
+You'll see the flat for ten minutes and live in it for years. In those ten minutes the owner is charming and the sun is shining. So take a list.
+Compare two flats in the demo, with the travel counted as part of the rent. The cheaper one often isn't.
+!! View a flat
+1. Look at the address at night too: light, noise, dogs, the walk from the bus.
+2. Turn on all taps at once. Flush. Ask how many hours of water there are, and from where.
+3. Look for damp: corners, behind the wardrobe, a smell of fresh paint.
+4. Check the phone signal in the bedroom, the sockets, the locks, and whether windows open.
+5. Ask a neighbour what they'd change.
+6. Ask what isn't included: maintenance, water, parking, power backup.
+7. Pay nothing before you've seen it, seen the owner's ID and proof that they own it, and have a receipt.
+~ Travel time is rent, paid in life. | Two extra hours a day are a month and a half of waking time each year.
+^ gt-halo, gt-anchor
+? What if they want money to hold it, today? | "Another family is coming at five" is the oldest line there is. If it's true, there will be another flat.
+? What if I share with others? | Agree on five things first: money, noise, guests, cleaning, and how someone leaves. Write them down.
+? What if landlords refuse me because of my religion, job, food or being single? | It happens and it is unfair. Ask colleagues and others who live there for owners who don't, and keep your energy for the home and not for the owner's mind.
+= Security deposit | Money that the owner holds against damage and gives back when you leave.
+= Broker | Someone who finds a flat for you for a fee, often one month's rent.
+= Maintenance charge | Monthly money for lifts, guards, cleaning and repairs of a building.
+
+## ho-lease | lease wide | Reading a rent agreement
+An agreement is written by the person who owns the flat. That isn't evil. It just means that you must read it. In India most are for eleven months, because longer ones have to be registered.
+Find the traps in the demo. Tap every sentence that you'd change.
+A model law says that the deposit for a home should be no more than two months' rent, but it counts only in states that adopted it. In some cities, owners ask for much more. Published sources about state rules contradicted each other when we checked, so ask at the sub-registrar or a lawyer which limit holds where you live.
+!! Move in and out without a fight
+1. On the first day, film every room, slowly, with the meter readings. Send the film to the owner.
+2. List every scratch and have both sign it.
+3. Pay by bank transfer, never in cash without a receipt.
+4. Report every fault in writing, the same day.
+5. Give notice in writing, exactly as the agreement says.
+6. On the last day, film again, hand over the keys against a signature, and agree on the date for the deposit.
+~ The film from the first day is worth one deposit. | On the first day everyone is friends.
+@! Model Tenancy Act, PRS India | https://prsindia.org/policy/report-summaries/draft-model-tenancy-act
+>> Check four things in any country: how large a deposit may be and who keeps it, how much notice each side must give, how much the rent may rise, and whether you must register your address.
+? What if the owner keeps the deposit? | Write once with your film and a date. Then a legal notice. Then the rent authority or a small claims court. Legal aid is on 15100.
+? What if the owner walks in whenever they like? | It is your home while you pay. Agree in writing on one day's notice, except for emergencies.
+? What if I need to leave early? | Look for the lock-in clause before you sign. If there's one, offer to find the next tenant.
+= Lease | The contract under which you may use someone else's property.
+= Lock-in period | Time in which neither side, or only you, may leave without paying.
+= Notice period | How long before leaving you must say so.
+= Registration | Recording a contract with a government office, which makes it stronger as proof.
+
+## ho-danger | houserisk flip | The house that wants to kill you
+Homes kill by gas, current, fire, falls and water. Each has a switch. Walk through the demo and find what is wrong in each room.
+!! If you smell gas
+1. Touch no switch, neither on nor off. No flame, no phone in the room.
+2. Close the regulator or the main valve.
+3. Open doors and windows.
+4. Get everyone out.
+5. From outside, call the emergency number printed on your gas book. 1906 is the usual LPG leak number. For fire, 112 or 101.
+6. Go back only when they say so.
+!! Once a year, on one day
+1. Check the date on the gas hose, and change it as printed on it.
+2. Press the test button on the earth leakage switch (RCCB). If it doesn't trip, call an electrician.
+3. Test the smoke alarm, or buy one.
+4. Look for warm sockets, and cables under carpets.
+5. Clean the drains before the rains, and the fan, the exhaust and the filters.
+6. Walk the way out in the dark.
+~ Know where the main switch, the water valve and the gas valve are. Tonight. | You'll need them in the dark, with wet feet.
+@ LPG safety, PMUY consumer guidance | https://pmuy.gov.in/docs/Consumer_Guidance.pdf
+? What if oil in the pan burns? | Turn off the heat, put on the lid, leave it there. Never water, which throws burning oil at you.
+? What if someone gets an electric shock? | Main switch first. Then touch them. Then 112, and push on the chest if they don't breathe.
+? What if a child or old person lives here? | Lock up cleaning products and medicines, guard the windows, cover the sockets, fix grab bars in the bathroom, and take away loose rugs.
+= RCCB | A switch that cuts the current within an instant when it leaks, for example through a person.
+= MCB | A switch that cuts the current when too much flows through a wire.
+= Regulator | The valve on top of a gas cylinder.
+
+## ho-run | chores | Running costs of being alive
+Entropy is patient. Food rots, dust falls, bills come, and the drain blocks on a Sunday. A home doesn't stay the same by itself. It is a stock that decays, and housework is the inflow that keeps it level.
+The secret is rhythm and not effort. Five minutes daily keeps the level. Four hours after three weeks only brings it back.
+- Daily: Dishes, floor of the kitchen, bed, rubbish, two-minute tidy.
+- Weekly: Clothes, bathroom, sweep and mop, shopping list, bills.
+- Monthly: Fridge, fans, under things, water filter check.
+- Mosquitoes: Empty all standing water once a week, since they need about a week to grow. That is how you fight dengue.
+~ Share the thinking and not only the doing. | "Just tell me what to do" leaves the hardest job, noticing, with the other person.
+? What if I hate cleaning? | Ten minutes with a timer and music, every day at the same time. Own fewer things.
+? What if I live with someone messier? | Agree on a minimum for shared rooms. In your own rooms, everyone is king.
+? What if I'm too low to do anything? | One thing: open the window and wash one cup. If it lasts for weeks, that's a signal about you and not about the cup. Talk to someone.
+= Maintenance | Regular small work that keeps something from breaking.
+= Entropy | The tendency of things to fall into disorder unless energy is put in.

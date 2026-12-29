@@ -1,0 +1,91 @@
+# arrive | Arrival | Your first hour in a body | Arrival | body
+Welcome. You are now a warm, wet, upright animal with about 200 bones and a voice. The body was running before you arrived and it will keep most of itself running without you. This first part keeps you alive for the first day. Everything after it helps you live well.
+%% What it is: One human body. It runs on air, water, food, sleep, warmth and company.
+%% Normal operation: You breathe, blink, balance and digest without deciding to.
+%% First upkeep: Air at once, warmth within the hour, water today, food today, sleep tonight.
+%% Warning signs: Can't breathe, heavy bleeding, chest pain, confusion, one side going weak. Call 112.
+
+## ar-order | needs wide | The order in which a body fails
+Not all needs are equally urgent. A body can go weeks without food but only minutes without air, so when several things are wrong, fix them in order of speed. Rescue workers teach this as the __rule of threes__: about three minutes without air, three hours without shelter in extreme cold or heat, three days without water, three weeks without food. It is a rough guide for ranking dangers. It isn't a promise about any one person.
+The same ordering works far beyond rescue. In any mess, ask which need will hurt first if nobody touches it. That one comes first, even when another one is louder.
+Pull a supply away in the demo and watch which gauge empties first.
+- Air: Minutes. The brain has almost no store of oxygen.
+- Temperature: Hours. The core has to stay near 37 °C. Wind and wet clothes speed up the loss, humid heat blocks cooling.
+- Water: Days, and much less in heat or with diarrhoea.
+- Sleep: You can miss a night, but judgement drops long before you notice.
+- Food: Weeks at the extreme, but mood, strength and thinking suffer within a day.
+- People: No clock you can see. Being alone for a long time harms health as slowly and as surely as poor food.
+~ The loudest need isn't always the most urgent. | Attention goes to whatever is noisy or new. A quiet need, like drinking water on a hot day, sends a weak signal until late.
+? What if several needs call at once? | Take the fastest one first. Breathe slowly, move to shade or warmth, drink, then eat, then rest. Only then try to solve the big problem that started it.
+? What if I feel awful and can't say why? | Run through the list: air, temperature, water, food, sleep, toilet, people. A surprising share of bad moods is one of these.
+? What if I'm lost outdoors? | Stay where you are, get out of sun, wind and rain, make yourself visible and call 112. People who keep walking are harder to find.
+= Rule of threes | A rough ranking of dangers: three minutes without air, three hours without shelter in extreme weather, three days without water, three weeks without food.
+= Core temperature | The temperature of the inner organs, which the body keeps near 37 °C.
+= Triage | Sorting problems by how soon they do harm, so the fastest is treated first.
+
+## ar-auto | autopilot flip | What runs itself, and what is now your job
+Most of the body is not under your command. Your heart, your digestion and your temperature are run by the __autonomic nervous system__. You only hear from it when something is off, and it speaks in feelings: thirst, warmth, pain, unease.
+A few systems have two drivers. Breathing runs by itself, but you can take the controls at any moment. That makes it the easiest handle on the automatic part, and it comes back in the chapter on emotions.
+Then there are the things that nothing will do for you. The body can't walk to a tap, lie down on time, see a dentist or say no to a tenth hour of screen. That list is short, and it is the rest of this manual.
+Tap the parts of the figure to see who is driving.
+| Runs itself | Shared controls | Entirely your job |
+| Heartbeat, digestion, sweating, healing, pupils | Breathing, blinking, posture, swallowing | Supplying water, food, movement and sleep, avoiding damage, getting repairs |
+~ You were not given a warning light for most slow problems. | High blood pressure, weak bones and early tooth decay are usually silent. Humans wait for pain, and pain comes late.
+? What if I start thinking about my breathing and can't stop? | It feels strange and is harmless. Put your attention on something outside the body and the automatic driver takes over again.
+? What if my heart suddenly beats hard? | Exercise, fright, caffeine and fever all do that. If it comes with chest pain, fainting or trouble breathing, or if it won't settle at rest, treat it as urgent.
+? What if I sweat although I'm not hot? | That can be nerves. The same system that cools you also prepares you for danger.
+= Autonomic nervous system | The part of the nervous system that runs organs without your attention.
+= Reflex | A fast automatic action, such as pulling a hand off something hot before you feel pain.
+
+## ar-senses | senses | The senses report, the brain guesses
+You will feel as if you look out through windows at the world. You don't. Your eyes, ears, skin, tongue and nose send patchy signals, and the brain builds its best guess from them and from what it expected. Then it presents the guess as fact.
+Each eye has a hole in its view where the nerve leaves. You never notice, because the brain paints it over. The demo lets you catch it doing that.
+This matters more than it seems. If even seeing is a guess, then so are "he is angry with me" and "this will go wrong". Ground truth, the cold blue part of this manual, is about checking such guesses.
+- Outward senses: Sight, hearing, touch, taste, smell.
+- Balance: Fluid in the inner ear tells you which way is down.
+- Body position: You know where your hand is with your eyes shut. This is called proprioception.
+- Inner sense: Hunger, heartbeat, a full bladder, tension. This is called interoception, and people differ a lot in how clearly they feel it.
+~ Certainty is a feeling and not a measurement. | The brain hides its editing. You get the finished picture without a note saying which parts were filled in.
+^ gt-confirm
+? What if two people remember the same event differently? | That is normal. Each brain edited its own version. Compare notes or look for a record before you decide that somebody is lying.
+? What if I can't tell what I'm feeling in my body? | Many people can't at first. Stop three times a day and check four places: jaw, shoulders, stomach, breath. The signal gets clearer with practice.
+? What if my eyes and my balance disagree? | You feel sick. On a boat or in a car, look at the horizon so that both reports match again.
+= Blind spot | The place in each eye's view with no light sensors, which the brain fills in.
+= Interoception | Sensing the state of the inside of the body, such as hunger or a racing heart.
+= Proprioception | Knowing where your limbs are without looking.
+
+## ar-day | firstday wide | The first day, step by step
+Do this in order. It assumes that you have woken up in a city with nothing arranged. If a human is with you, ask them for help early. Most humans like being asked for something small and clear.
+!! Your first hour
+1. Check that you can breathe easily and that nothing is bleeding. If either is wrong, call 112.
+2. Look for danger around you: traffic, fire, water, height, live wires. Move away from it.
+3. Get to a bearable temperature. Shade and moving air if hot, dry layers and shelter if cold.
+4. Drink clean water. Bottled, boiled or filtered if you don't know the supply.
+5. Use a toilet and wash your hands with soap.
+6. Eat something plain and freshly cooked.
+7. Find out where you are, the date and the local emergency number.
+!! Before the first night
+1. Find a safe place to sleep with a door that closes.
+2. Tell one person where you are and when you will be in touch.
+3. Charge the phone and save the emergency numbers and one contact.
+4. Put your papers, money and any medicine in one place.
+5. Go to bed at a normal local hour, in the dark, even if you are not sleepy.
+~ Write down who you would call in an emergency, and make sure the number is not only in your phone. | Everyone assumes that the phone will be there, charged and unlocked.
+@ 112 and PM RAHAT, Ministry of Road Transport | https://pib.gov.in/PressReleasePage.aspx?PRID=2228172
+? What if I have no money at all on day one? | In India, police stations, gurdwaras and many temples, night shelters and government hospitals will not turn you away for having no money. 112 can direct you.
+? What if I don't speak the language? | Point, draw, use a translation app, and learn five phrases first: hello, please, thank you, sorry, help.
+? What if I feel overwhelmed? | Narrow the world to the next hour. Water, food, a toilet, a place to sit. A body that is looked after makes the mind much quieter.
+= Emergency contact | A person whom others should call if you can't speak for yourself.
+
+## ar-map | lifemap wide | One map for the whole manual
+Humans file their lives in separate drawers: health, work, money, family. The body doesn't. Poor sleep makes you snap at people, a quarrel ruins your focus, bad focus costs you work, less money keeps you awake. Everything is connected, and most of the connections run in __loops__.
+There are two kinds of loop. A __reinforcing loop__ feeds itself, upwards or downwards. Friends give energy, and energy lets you see friends. A __balancing loop__ pushes back toward normal, as sweating does when you are hot.
+The map below is a simple model of such a life. Nudge anything, watch the wave travel, and notice that the effect often shows up somewhere else and later. When you are stuck in one drawer, the way out is often in another one.
+~ Look for the cause one or two steps away from the place where it hurts. | The mind blames whatever happened last and nearest. "I'm lazy" is a quicker story than "I have slept six hours for two weeks".
+^ gt-cause
+? What if everything is going down at once? | Pick the one node you can lift today, usually sleep, food, movement or one person. A reinforcing loop runs upwards as readily as it ran down.
+? What if I improve one thing and nothing happens? | Wait. Several of these links take weeks. If nothing moved after a month, you pushed the wrong node.
+? What if my life doesn't look like this map? | Then draw your own. Write down eight things that matter to you and draw an arrow wherever one changes another. The drawing is worth more than this one.
+= Feedback loop | A chain of effects that comes back to where it began.
+= Reinforcing loop | A loop that makes a change grow, in either direction.
+= Balancing loop | A loop that pushes a system back toward a target.

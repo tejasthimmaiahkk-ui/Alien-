@@ -1,0 +1,88 @@
+# mind | The mind | The mind: attention, habits, will | How minds work | mind
+The mind you've received is brilliant, lazy and easily distracted. It can hold about four things at once, it forgets most of what it hears, and it hands nearly half of the day to autopilot. Those are its operating limits, not your failures. Build around them and it will do astonishing things.
+%% What it does: Selects, remembers, predicts, plans, automates.
+%% Normal operation: One hard thing at a time, 60 to 90 minutes, then a real break.
+%% Upkeep: Write things down. Close open loops. Guard the first hours of the day.
+%% Warning signs: Busy all day and nothing finished. Reaching for the phone without knowing why.
+
+## mi-attention | spotlight | Attention: one beam, not a floodlight
+You have one spotlight for hard things. When you believe that you are doing two hard things together, you are switching, and each switch costs time and leaves a residue of the last task behind.
+Try the demo. First do two small tasks one after the other. Then do them mixed. The mixed version feels busier and is slower.
+- Protect it: Phone in another room. Not face down on the table, since part of you keeps watching it.
+- Aim it: Write the one thing on paper before you start.
+- Rest it: Walk, look at something green, do nothing. Scrolling isn't rest for the spotlight.
+~ The most productive hour is the one in which nobody can reach you. | Being reachable feels responsible.
+? What if my work is interruptions? | Then bundle them: answer at fixed times, and defend one quiet hour a day.
+? What if I can't focus at all? | Check sleep, food, noise and whether the task is clear. If it has been so since childhood and causes trouble in several areas of life, a specialist can test for attention disorders.
+? What if music helps me? | For dull tasks, yes. For reading and writing, words in the music compete with words in your head.
+= Attention | The selection of a few signals out of millions for conscious work.
+= Task switching | Moving between tasks, which costs time and leaves traces of the last one.
+= Working memory | The small space, about four items, in which you hold and handle thoughts.
+
+## mi-habit | habitloop | Habits: how the autopilot is programmed
+In one diary study about 43 percent of what people did was done nearly every day, in the same place, while thinking of something else. That is a gift if the program is good.
+A habit is a link between a __cue__ and an __action__, written by repetition and sealed by a __reward__. In the studies, new habits took a median of around two months, with a range from four days to nearly a year. So the famous 21 days is a myth, and one missed day doesn't matter.
+Grow one in the demo. Watch what a vague cue does, and what happens when the action is too big.
+!! Build a habit
+1. Choose one, and make it so small that you could do it ill: one push-up, one line, one glass.
+2. Tie it to something you already do: "After I brush my teeth, I ..."
+3. Put the tool where you will trip over it.
+4. Do it every day at the same moment. Tick a calendar.
+5. Never miss twice.
+6. When it runs by itself, make it a little bigger.
+~ To end a bad habit, change the place and not the promise. | A promise lives in the head. The cue stands on the table.
+@ How long habits take, review of studies | https://pubmed.ncbi.nlm.nih.gov/39685110/
+@ Habits, American Psychological Association | https://www.apa.org/monitor/2020/11/career-lab-habits
+? What if I break the streak? | Nothing is lost. The link weakens slowly. Do the smallest version today.
+? What if I want to change ten things? | Choose the one that makes the others easier. For most bodies that's sleep.
+? What if I do it only when I feel motivated? | Then it's a mood and not a habit. The cue has to be stronger than the mood.
+= Habit | An action that starts by itself when its cue appears.
+= Cue | The signal that starts a habit: a time, a place, a feeling, an earlier action.
+= Reward | What tells the brain that an action is worth repeating.
+= Implementation intention | A plan in the form "When X happens, I will do Y".
+
+## mi-friction | friction wide | Will is weak, rooms are strong
+Humans explain behaviour by character. Watch them for a week and you find that behaviour mostly follows the path of least effort. Move the snack four steps away and it is eaten less. Put the guitar on a stand and it is played.
+So don't fight yourself every day. Fight once, by rearranging the room. The demo is a flat with a person in it. Move things nearer or farther and let a week run.
+- Add friction: Delete the app, log out, unplug, give the card to someone, buy the small pack.
+- Remove friction: Lay out clothes, prepare the bag, open the document, cut the fruit.
+- Choose people: The strongest feature of any room is who is in it.
+Studies of single nudges show small and mixed effects on average. Changing your own room for your own goal isn't quite the same thing, and it costs nothing to test on yourself.
+~ Make the decision once, when you're strong, for the time when you'll be weak. | In the strong moment you can't imagine the weak one.
+^ gt-hot
+? What if I share the room? | Agree on one shelf or one hour that is yours.
+? What if I just need more discipline? | People who look disciplined mostly report fewer temptations. They set up their days so that they rarely have to resist.
+? What if it stops working? | You've got used to it. Change the room again.
+= Friction | Any small effort that stands between you and an action.
+= Commitment device | Something you set up now that limits what you can do later.
+= Self-control | Choosing the longer-term good over the nearer one, easiest when temptation is out of sight.
+
+## mi-memory | openloops | Memory leaks, so write it down
+Your memory isn't a recording. It is rebuilt each time you use it, and it changes a little with every rebuild. Even vivid memories can be wrong in the details, and confidence says little about accuracy.
+Unfinished things have another effect: they keep knocking. Each open loop uses a bit of the spotlight. Writing it down with a next step quiets it, although nothing has been done yet.
+!! Empty the head, once a week
+1. Take ten minutes and write down everything that is on your mind, large and small.
+2. For each one, ask whether it can be dropped. Many can.
+3. If it takes under two minutes, do it now.
+4. For the rest, write the next physical step: "call", "print", "ask Meera for the date".
+5. Give each step a day or a place.
+6. Look at the list tomorrow morning, before the phone.
+~ One notebook, not five apps. | A new app feels like progress.
+^ gt-story
+? What if I forget names? | Say the name aloud when you hear it, link it to a picture, use it once more when you leave. If it's gone, ask. People like being asked.
+? What if I remember something differently from my partner? | Probably both of you are partly wrong. Look for a photo or a message, and if there's none, let it go.
+? What if my memory is getting worse quickly? | Sleep, stress, alcohol, low B12, thyroid, medicines and low mood are common causes and can be treated. See a doctor, and take someone along.
+= Open loop | An unfinished thing that keeps using attention until it is done, dropped or written down.
+= Reconstructive memory | The fact that remembering rebuilds the past instead of replaying it.
+
+## mi-feed | feed | The machines that study you
+There is one more system in this world that you must understand. On the other side of the screen, computers test thousands of small variations to find what keeps your thumb moving. They don't want to harm you. They have been told to maximise time, and outrage, envy and "just one more" work well.
+The strongest trick is the __uncertain reward__. If each pull brought something good, you would stop when you had enough. Because it only sometimes does, you keep pulling.
+~ If you can't find what you came for within a minute, the page has other plans for you. | You opened it with a purpose and it took the wheel.
+^ gt-avail, gt-confirm
+? What if I need these apps for friends or work? | Keep the tool and remove the feed: use the website on a computer, turn off everything except messages from people, set two times a day.
+? What if my child wants a phone? | Later and simpler is safer. Shared charging place at night, no phone in the bedroom, and adults follow the same rule.
+? What if I feel worse after scrolling? | Track it for a week: mood before, minutes, mood after. Your own numbers will convince you better than this page.
+= Variable reward | A reward that comes unpredictably, which makes an action hard to stop.
+= Attention economy | A market in which your time and attention are what is being sold.
+= Algorithm | A set of rules by which a computer chooses, for example, what you see next.

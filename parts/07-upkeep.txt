@@ -1,0 +1,119 @@
+# upkeep | Upkeep | Upkeep: cleaning, checking, protecting | Upkeep | body
+A body has surfaces, moving parts and an immune system, and all of them do better with small regular care than with large late repairs. This part is the service booklet. Most of it takes minutes a day.
+%% What it does: Prevents decay, infection and silent disease.
+%% Normal operation: Teeth twice a day, hands often, body daily in heat, vaccines on schedule.
+%% Upkeep: Dentist once a year, eyes every two years, blood pressure yearly, screening from 30.
+%% Warning signs: A lump, a sore that won't heal in three weeks, unusual bleeding, a mole that changes.
+
+## up-teeth | teeth | Teeth do not grow back
+Tooth enamel is the hardest thing in the body, and it can't repair a hole. Bacteria turn sugar into acid, and for about half an hour after each snack the acid wins. Saliva then slowly puts minerals back. So it isn't only how much sugar you eat. It is __how often__.
+Put the snacks on the day and watch the line cross the danger level. Six small sweets are worse than one big dessert.
+!! Brush properly
+1. Use a soft brush and a fluoride paste with 1,350 to 1,500 ppm for anyone over about seven. The number is on the tube.
+2. Two minutes, twice a day, one of them last thing at night.
+3. Tilt the bristles toward the gum and make small circles. Do all three sides of each tooth.
+4. Clean between the teeth once a day with floss or small brushes.
+5. Spit out, and don't rinse with water. The fluoride should stay.
+6. Change the brush about every three months.
+~ Night brushing is the one that matters. | You are tired, and nothing hurts yet. Saliva almost stops while you sleep, so nothing defends the teeth.
+@ Oral hygiene, FDI World Dental Federation | https://fdiworlddental.org/sites/default/files/2025-06/FDI%20Oral%20Hygiene%20Fact%20Sheet.pdf
+? What if my gums bleed? | That is usually a sign of inflammation from plaque. Brush and clean between the teeth gently for two weeks. If it still bleeds, see a dentist.
+? What if I'm afraid of the dentist? | Say so on the phone. Ask for a stop signal and for numbing. Early visits are short and cheap, late ones are neither.
+? What if a tooth gets knocked out? | Hold it by the crown, rinse it briefly in milk, push it back in or keep it in milk, and reach a dentist within an hour.
+= Enamel | The hard outer shell of a tooth, which can't regrow.
+= Plaque | A film of bacteria on teeth that makes acid from sugar.
+= Fluoride | A mineral that hardens enamel and slows decay.
+
+## up-clean | hands flip | Clean enough
+You are a walking garden of microbes and most of them help. The aim of hygiene isn't to be sterile. It is to break the few routes by which trouble travels, and most of those routes go over the hands.
+Wash for the length of two rounds of "Happy birthday". The demo shows which places people miss.
+- Hands: Soap and 20 seconds, before food and after the toilet, transport and nose blowing.
+- Body: Daily in heat, less in cold weather. Soap for armpits, groin and feet, water for the rest.
+- Private parts: Water only on the inside. No douches, no perfume.
+- Hair: As often as it feels dirty. That differs a lot between people.
+- Clothes: Underwear and socks daily. Sunlight is a fine disinfectant.
+- Bedding: Every one or two weeks.
+- Smell: Clean skin and clean clothes first, deodorant second. Humans judge each other by smell and rarely say so.
+~ Dry your hands and the spaces between your toes. | The washing feels like the end of the job. Wet skin spreads germs and grows fungus.
+? What if I sweat a lot? | Cotton or sport fabrics, a spare shirt, and an antiperspirant at night. If it soaks your clothes without heat, ask a doctor. It can be treated.
+? What if my skin itches? | Less soap, cooler water, a plain moisturiser on damp skin. Red rings are usually fungus, and creams that mix in steroids make them worse. Ask a pharmacist or doctor for the right one.
+? What if I menstruate? | Pads, cups, tampons and period underwear are all fine. Change pads and tampons every 4 to 8 hours, and wash your hands before and after. Pain that stops your life isn't "normal", so see a doctor.
+= Microbiome | All the microbes that live on and in you.
+= Hygiene | Habits that break the routes by which germs travel.
+= Menstrual cycle | The roughly monthly rhythm of hormones that prepares a body for pregnancy and ends in bleeding if none happens.
+
+## up-shield | shield | Skin, eyes and ears
+Three sensors sit on the outside and wear out for good. All three are damaged by __dose__, which means strength multiplied by time. That is good news, since you can turn down either one.
+- Skin: Ultraviolet light ages it and can cause cancer. When the UV index is 3 or more, use shade, a hat, clothes, and sunscreen of SPF 30 or higher on what is left. Dark skin burns less and is not immune.
+- Eyes: Screens tire them and don't destroy them. Blink, look far, and get an eye test every two years. Never look at the sun, and wear eye protection when things fly.
+- Ears: The tiny hair cells inside never regrow. WHO's safe dose is 40 hours a week at 80 decibels, 4 hours at 90 and 20 minutes at 100.
+Set the loudness in the demo and read your weekly budget.
+~ Ringing ears after a concert are an injury. | It fades by morning, so it counts as part of the fun.
+@ Safe listening, WHO | https://who.int/news-room/questions-and-answers/item/deafness-and-hearing-loss-safe-listening
+? What if I love loud music? | Wear earplugs made for music. They lower everything evenly. Stand away from the speaker, and take breaks outside.
+? What if a mole changes? | Watch for uneven shape, ragged edges, several colours, growth, or bleeding. Any of these means a doctor.
+? What if my child sits close to the screen? | Have the eyes tested, and send them outdoors every day. Time outside lowers the risk of short sight in children.
+? What if I use whitening cream? | Many contain steroids or mercury that thin and poison the skin. Your skin colour isn't a fault that needs repair.
+= Dose | Strength multiplied by time.
+= SPF | How much longer skin takes to redden with sunscreen on than without it.
+= UV index | A scale for the strength of the sun's ultraviolet light. Protect yourself from 3 upward.
+= Decibel | A measure of loudness. Each 10 more means ten times the energy.
+
+## up-vaccine | herd wide | Vaccines: training without the war
+Your immune system learns by meeting an enemy. A vaccine shows it a harmless picture of one, so that the learning happens without the illness. When enough people are trained, a germ can't find its next host, and even people who can't be vaccinated are protected.
+Set the share of vaccinated people in the demo and drop one infection into the crowd. Near the threshold, a few percent decide between a spark and a fire.
+Children in India get their vaccines free under the national programme, with the dates on a card. Since 28 February 2026, girls aged 14 are offered a free single dose against HPV, the virus behind most cervical cancer.
+| For adults, ask a doctor about | Usual reason |
+| Tetanus booster | Every ten years, and after dirty wounds |
+| Hepatitis B | If you never had it |
+| Influenza | Yearly, above all over 50 or with a long illness |
+| HPV | Best before first sex, useful for others too |
+| Pneumonia and shingles | Older adults and people with weak immunity |
+| Rabies | At once after a bite or scratch by a mammal |
+~ Keep the card. | It is a piece of paper from childhood, and you will need it for schools, visas and doctors for the rest of your life.
+@! HPV vaccination, Press Information Bureau | https://pib.gov.in/PressReleasePage.aspx?PRID=2234009
+@ Indian adult immunisation guidelines 2026, summary | https://medicaldialogues.in/amp/vaccines/guidelines/indian-consensus-guidelines-on-adult-immunization-2026-update-released-key-takeaways-165843
+? What if I lost my records? | Tell the doctor. For most vaccines it is safe to repeat a dose rather than guess.
+? What if I read that vaccines are dangerous? | Every medicine has side effects, mostly a sore arm and a day of tiredness. Serious ones are very rare and are tracked. Compare that number with the number for the disease.
+? What if I had a bad reaction before? | Tell the doctor exactly what happened and when. Some reactions rule out one vaccine, and few rule out all.
+^ gt-avail, gt-cause
+= Vaccine | A harmless preview of a germ that trains the immune system.
+= Herd immunity | Protection of everyone when enough people are immune for a germ to die out.
+= Booster | A later dose that refreshes the training.
+
+## up-sex | sexhealth flip | Sexual health, plainly
+Most human bodies come with a wish for sex, some with little or none, and all of that is normal. It is also the way that humans make new humans, with or without a plan. So it needs two things that shame makes difficult: knowledge and conversation.
+The first rule comes before all others. __Everyone involved wants it, says so freely, and can stop at any time.__ In India the law puts the age of consent at 18. The part on love and family says more.
+| Method | How well it prevents pregnancy | Protects from infections |
+| Implant, IUD, sterilisation | Best, and hard to use wrongly | No |
+| Pill, injection, patch, ring | Very good if used exactly as told | No |
+| Condom | 98 in 100 couples a year with perfect use, fewer in real life | Yes, the only one |
+| Withdrawal, calendar counting | Poor | No |
+~ Test together before you stop using condoms. | It feels like distrust. Most infections have no signs, so nobody knows who to distrust.
+@ Condoms, WHO | https://who.int/news-room/fact-sheets/detail/condoms
+@ Contraception, WHO | https://who.int/news-room/fact-sheets/detail/family-planning-contraception
+? What if the condom broke or was forgotten? | Emergency contraception works best as early as possible, and within days. A pharmacist or doctor can help. After a risk of HIV, preventive medicine must start within 72 hours, at a government hospital.
+? What if something itches, burns or smells? | See a doctor and don't guess with creams. Most infections are easily cured, and partners need treatment too.
+? What if I feel no desire, or a lot of it? | Both ends of the range are human. It is a problem only if it troubles you or harms someone. Then a doctor or counsellor can help.
+? What if I'm ashamed to ask? | Doctors have heard it all this week. You can start with "this is embarrassing".
+= Contraception | Methods that prevent pregnancy.
+= STI | An infection passed on by sex, often without any signs.
+= IUD | A small device placed in the womb by a professional that prevents pregnancy for years.
+
+## up-service | service wide | The service schedule
+Machines get a service booklet and humans get a birthday cake. Here is the booklet. Set your age and tick what is done. It is a starting list for a talk with a doctor, who will change it for your history.
+In India, adults over 30 can be screened for high blood pressure, diabetes and cancers of the mouth, breast and cervix through the public health system, by local health workers and at health centres.
+!! Make a doctor's visit useful
+1. Write down your three most important points before you go.
+2. For each symptom: since when, where, how strong, what makes it better or worse.
+3. Bring a list of medicines, including herbal ones, and past reports.
+4. Ask: what is it, what else could it be, what happens if we wait?
+5. Repeat the plan back in your own words.
+6. Ask when to come back, and which signs mean sooner.
+~ The best time for a check is when nothing is wrong. | It feels like looking for trouble. That is exactly what it is, while the trouble is small.
+@! Screening for common diseases, Press Information Bureau | https://pib.gov.in/PressReleasePage.aspx?PRID=2243768
+? What if I can't afford checks? | Government health centres and district hospitals do the basic ones at no or little cost. Ask at the nearest Ayushman Arogya Mandir.
+? What if I'm afraid of what they might find? | It is there whether you look or not. Looking only changes what can be done about it.
+? What if the doctor doesn't listen? | Say, "I'm worried about this, can you tell me why you're not?" If that fails, see another doctor.
+= Screening | Testing healthy people for a disease that has no symptoms yet.
+= Medical history | A record of your illnesses, medicines, allergies and family risks.

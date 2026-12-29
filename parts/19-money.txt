@@ -1,0 +1,103 @@
+# money | Money | Money: the shared fiction that feeds you | Money basics | money
+Money is a promise that strangers accept. You give hours, skills or things, you get promises, and you hand them on for rice, rent and rest. It isn't good or evil. It is a store of choices. This part is the plumbing: where it flows in, where it leaks out, and how to keep a pool of it standing.
+%% What it does: Moves work through time and between strangers.
+%% Normal operation: Less goes out than comes in, every month, automatically.
+%% Upkeep: Ten minutes a week with your accounts. One hour a month with the plan.
+%% Warning signs: You don't know what you spent. You pay one debt with another. You hide purchases.
+!w This part is education about how money works and not advice for your own case. All numbers in the demos are examples to play with. No product or company is recommended here.
+
+## mo-flow | tank | One tank, two pipes
+Your money is a tank. Income is the pipe in, spending is the pipe out, and the level is what you own. A high income with a higher outflow runs dry. A small income with a smaller outflow fills up. People look at the pipe in, because it is what others admire.
+Four things feed the tank: work, things that you own and that pay you, gifts and support, and borrowing, which is only outflow in disguise.
+Set your pipes in the demo and let two years pass. Then add a shock.
+- Fixed costs: Rent, loans, insurance, fees. They leave whatever kind of month it was, so keep them low.
+- Needs that vary: Food, transport, light, medicine.
+- Wants: Everything that makes the month nice. Plan them, don't forbid them.
+- Future you: Saving. It's a bill, and the first one to be paid.
+~ Wealth is what you don't see. | The car is visible, and the money that isn't there because of the car is not.
+? What if my income is too small to save anything? | Then the pipe in is the problem and not your discipline. Look at the part on work and skills, and at benefits that you're entitled to. Even ₹50 a week builds the habit.
+? What if my income changes every month? | Live on the worst month of the last year. Put everything above that aside, and pay yourself a fixed amount from it.
+? What if I support my family? | Decide on a fixed amount that you can give for years. It's kinder than giving everything and breaking.
+= Cash flow | Money coming in and going out over a period.
+= Net worth | What you own minus what you owe.
+= Fixed cost | A cost that stays the same whatever you do this month.
+= Savings rate | The share of your income that you keep.
+
+## mo-budget | envelopes | A plan for every rupee
+You don't need an app with forty categories. Three pots are enough to start: needs, wants, future. A common starting split is 50, 30 and 20 percent. In an expensive city, needs may take 65. Then start from what is true, and move one point at a time.
+Sort a month in the demo. The interesting cases are the ones where people disagree.
+!! Your first money plan, in one hour
+1. Download the last three months from your bank.
+2. Mark every line: need, want, future, or "I have no idea".
+3. Add up each pot and divide by three. Don't judge, just look.
+4. Pick the one leak that surprises you most and close it: a subscription, a daily delivery, a fee.
+5. On the day your pay arrives, move the future pot out automatically, before you can see it.
+6. Live from what's left, without counting every tea.
+7. Look again on the same day each month.
+~ The "no idea" pile is your raise. | Small sums feel like nothing, and there are three hundred of them.
+? What if my partner and I spend differently? | One pot for shared things, one free pot for each, and no comments on the free pots.
+? What if I fall off the plan? | Every month begins at zero. Start again on the 1st, without a speech.
+? What if a festival or wedding destroys it every year? | It comes every year, so it isn't a surprise. Divide it by twelve and make it a bill.
+^ gt-present
+= Budget | A plan that gives every rupee a job before it is spent.
+= Pay yourself first | Moving savings away on payday, before spending begins.
+= Sinking fund | A small monthly amount for a large cost that you know is coming.
+
+## mo-infl | basket | Inflation: the leak in every pocket
+Prices rise over time. In India the central bank aims for 4 percent a year, and allows 2 to 6. In November 2026 consumer prices were 6.17 percent higher than a year before. One year earlier the same number was only 0.71. So nobody knows next year's.
+What does it do? Money under the mattress keeps its number and loses its groceries. At 6 percent, prices double in about twelve years. That is the __rule of 72__: divide 72 by the yearly rate, and you get the years until something doubles.
+So there are always two rates: what the bank pays, and what's left after prices. Only the second one counts.
+~ A raise below inflation is a pay cut. | The number went up, so it feels like success.
+@! Inflation, November 2026 | https://www.deshgujarat.com/2026/12/14/indias-cpi-inflation-hits-13-month-high-of-6-17-in-november-2026/
+@! Reserve Bank of India, December 2026 policy | https://www.rbi.org.in/scripts/FS_PressRelease.aspx?prid=64220&fn=2752
+? What if inflation is higher than my savings account pays? | Then money for next month still belongs there, because it must be safe. Money for in ten years doesn't.
+? What if I have debts at a fixed rate? | Inflation makes them slowly lighter. It isn't a reason to take more.
+? What if official inflation doesn't match my life? | It's an average basket. If you rent and have children in school, yours may rise faster. Calculate your own once a year.
+= Inflation | The general rise of prices, which lowers what one rupee buys.
+= Real return | What a saving earns after inflation has been taken off.
+= Rule of 72 | 72 divided by the yearly percentage gives roughly the years to double.
+= Repo rate | The rate at which India's central bank lends to banks, which moves all other rates.
+
+## mo-tax | slabs | Tax: the membership fee
+Roads, courts, vaccines and the police are paid from this. Tax on income in India works in __slabs__. Each slab taxes only the money inside it. So a raise never makes you poorer, although millions believe it.
+In the new regime for 2026-27 the first ₹4 lakh are free. Then come 5, 10, 15, 20 and 25 percent for each further ₹4 lakh, and 30 percent above ₹24 lakh. Up to ₹12 lakh of taxable income, a rebate brings the tax to zero. Employees first take off ₹75,000, and 4 percent cess is added to the tax.
+Move the slider and see the water rise through the steps.
+!! File a tax return
+1. Collect Form 16 from the employer, bank interest, and other income.
+2. Open the tax portal yourself. Never through a link in a message.
+3. Compare with the statement that the department already has about you (AIS and 26AS).
+4. Choose the regime. Let the portal calculate both.
+5. Fill in, submit, and __verify__. Without verification it doesn't count.
+6. Keep the receipt and the papers for eight years.
+~ File even when no tax is due. | You'll need the returns for a loan, a visa or a refund, always for the last three years.
+@! Income tax slabs 2026-27, ClearTax | https://cleartax.in/s/hi/income-tax-slabs
+>> Find out three things: whether tax is taken from your pay or you must pay it yourself, the last date for filing, and what counts as income. Freelancers are usually caught by the second one.
+? What if I work for myself? | Put a quarter to a third of each payment aside from the first day, in another account. Pay advance tax in the four instalments. Ask an accountant once a year.
+? What if I get a tax notice? | Read it calmly and check on the portal that it's real. Many are automatic questions about a mismatch. Answer before the date.
+? What if someone promises a bigger refund? | False claims are your crime, not theirs. The signature is yours.
+= Tax slab | A band of income that has its own tax rate.
+= Marginal rate | The tax on the last rupee you earned.
+= TDS | Tax deducted at source: tax that the payer takes off before you get the money.
+= Standard deduction | An amount that employees may take off their income without proof.
+= Cess | A small extra tax on the tax, meant for a certain purpose.
+
+## mo-bank | accounts | Where money sleeps
+A bank holds your money and lends it to others. That works as long as not everyone wants it back at once. So in India every depositor is insured up to ₹5 lakh per bank by the DICGC, which includes interest.
+| Place | For | Watch out for |
+| Savings account | Daily life, one month | Fees, minimum balance |
+| Fixed deposit | Money for a known date | Penalty for taking it out early |
+| Recurring deposit | Building up a sum monthly | Missed instalments |
+| Second account | Emergency money, out of sight | Keep a card for it at home |
+| Cash | Two weeks at most | Theft, fire, mice |
+Since April 2026 every bank must offer a basic account with zero balance that is free of charge.
+UPI is wonderful and merciless. Money leaves in a second and doesn't come back. One rule covers most frauds: __you never need a PIN to receive money.__
+~ Name a nominee on every account. | It's a box on a form that somebody will be grateful for when you aren't there.
+@! Deposit insurance, DICGC | https://www.dicgc.org.in/node/120
+@! Basic accounts from April 2026, RBI | https://www.rbi.org.in/commonman/English/Scripts/NotificationUser.aspx?Id=13173
+? What if I sent money to the wrong person? | Tell your bank and the UPI app at once, and call 1930 if it was fraud. The earlier, the better.
+? What if my bank fails? | Up to ₹5 lakh per bank is insured. Above that, spread it over several banks.
+? What if I have more than one bank account? | Two or three are useful: daily, emergency, long-term. Close the forgotten ones, since they collect fees and frauds.
+= Deposit insurance | A guarantee that you get your money back up to a limit if a bank fails.
+= Fixed deposit | Money given to a bank for a fixed time at a fixed rate.
+= UPI | India's system for instant payments between bank accounts by phone.
+= Liquidity | How fast you can turn something into money without losing value.

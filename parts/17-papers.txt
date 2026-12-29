@@ -1,0 +1,105 @@
+# papers | Paperwork | Papers: proving that you exist | Paperwork | people
+You have a body, a name and a voice, and none of these counts. For the state you exist when a paper says so. The papers depend on each other, so order matters more than effort. Get the first one right, spell your name the same way everywhere, and the rest is patience.
+%% What it covers: Identity, tax, bank, travel, driving, voting, health, and what to keep.
+%% Which country: India, checked on 29 December 2026. The logic is the same elsewhere.
+%% Upkeep: Once a year check addresses, nominees, expiry dates and passwords.
+%% Warning signs: Two spellings of one name. The only copy. Somebody else holds your originals.
+
+## pa-graph | papergraph wide | The order of papers
+Every paper asks for older papers. This is a graph with one root. Tap what you already have, and the demo shows what you can get next and what is still locked.
+In India the root is the __birth certificate__. For everyone born on or after 1 October 2023 it is the single proof of date and place of birth for school, licence, voting, marriage and Aadhaar. Registration is free within 21 days.
+!! Your first ten papers, in order
+1. Birth certificate. If it's missing, ask at the municipality or panchayat where you were born for late registration.
+2. Aadhaar, at an enrolment centre. Enrolment is free.
+3. A phone number in your own name, linked to Aadhaar.
+4. PAN, for tax and larger payments. Since April 2026, Aadhaar alone is no longer enough, so take your proof of birth.
+5. A basic bank account. Zero balance is allowed.
+6. DigiLocker, to carry all of this on the phone.
+7. Voter ID, from 18.
+8. ABHA number for health records, and a health insurance card.
+9. Driving licence, if you'll drive.
+10. Passport. Get it before you need it.
+~ Fix the spelling of your name today, everywhere, in one go. | One letter seems harmless. It costs weeks at the worst moment.
+@! Birth registration, questions and answers | https://dc.crsorgi.gov.in/crs/faq
+@! PAN rules from April 2026, Business Today | https://www.businesstoday.in/personal-finance/tax/story/new-pan-card-rules-from-april-1-2026-aadhaar-alone-may-no-longer-be-enough-521746-2026-03-22
+>> The order is almost the same everywhere: proof of birth or entry, proof of address, tax number, bank account, health cover, licence. Ask at the town hall which one unlocks the others.
+? What if I have none of them? | Start with a school record, a hospital record, an old ration card, or people who can confirm who you are. Legal aid on 15100 helps free of charge.
+? What if an agent offers to do it all? | Nearly all of it can be done by yourself for the official fee. An agent who asks for your password or OTP is a thief.
+? What if two papers disagree? | Correct the older or weaker one first, with the birth certificate or school record as proof. A legal name change needs an affidavit and a notice in the gazette.
+= Aadhaar | India's 12-digit identity number, linked to fingerprints and eyes.
+= PAN | Permanent Account Number, the ten-character number for income tax.
+= DigiLocker | The government app that holds digital versions of papers, which count as originals.
+= Affidavit | A written statement that you swear is true before an authorised person.
+= Proof of address | A document that shows where you live.
+
+## pa-cards | wallet | What each card does
+Humans carry a deck of cards and are often unsure what each one is for. Match the task and the card in the demo.
+- Aadhaar: Identity and address. Not proof of citizenship. Show the masked version, which hides eight digits, whenever that's enough. You can lock your fingerprints in the app.
+- PAN: Tax, bank accounts, investments, large purchases.
+- Passport: Travel, and the strongest proof of nationality that most people have.
+- Voter ID: Voting. Check that your name is on the current roll before every election, since the rolls are being revised.
+- Driving licence: Driving, and identity.
+- Ration card: Subsidised food and some schemes.
+- ABHA: Health records. No use as ID.
+Fees at the time of checking: Aadhaar address or name change ₹75, fingerprints and photo ₹125, uploading fresh documents online free until 14 June 2027.
+~ Write on every photocopy what it is for: "For SIM card, 29 December 2026." | A clean copy can be used again by anyone.
+@! Aadhaar update charges, UIDAI | https://uidai.gov.in/images/Aadhaar_Enrolment__and__Update__-__English.pdf
+? What if I lose a card? | Aadhaar, PAN and voter ID can be downloaded or reprinted online. For a passport or licence, report the loss to the police first and keep the number.
+? What if someone asks for my Aadhaar number by phone? | Hang up. Nobody official needs it that way.
+? What if a hotel or office keeps my ID? | They may look at it and copy it. The original goes back into your hand.
+= Masked Aadhaar | A version that shows only the last four digits.
+= Biometric | A body measurement used for identity, such as a fingerprint or an iris.
+= Electoral roll | The list of people who may vote in a place.
+
+## pa-pass | bureau | A form, an office, a day
+Offices follow rules that nobody tells you. In the demo you apply for a passport. See how many visits you need.
+Passport fees went up on 1 July 2026: ₹2,500 for 36 pages and ₹3,500 for 60 pages, and the quick Tatkaal service costs ₹5,000 or ₹6,000 in total. When we checked, one official page still showed the old amount, so go by what the application itself asks for.
+!! Survive any office
+1. Read the document list on the official site the evening before. Not on a video.
+2. Take originals, two copies of each, photos, a black pen and a printed appointment.
+3. Check that name, date of birth and address match in all papers, letter by letter.
+4. Arrive early in the morning, not on a Monday, not on the last day.
+5. Be polite to the person at the window. They're tired, and they can help.
+6. Before you leave, ask: what happens next, when, and what is my reference number?
+7. Photograph the receipt.
+~ Ask the exact name of the missing document and who issues it. | People hear "not complete", feel ashamed and go home.
+@! Passport fees, All India Radio | https://www.newsonair.gov.in/government-raises-passport-application-fees/
+? What if they say "come tomorrow"? | Ask politely for the reason and the rule, and write down the name. Tomorrow begin with "I was here yesterday and Mr or Ms ... told me".
+? What if I can't take a day off? | Many steps are online now, and some centres open on Saturdays. Book the first slot.
+? What if the website doesn't work? | Try another browser and early morning. Take screenshots with the time on them, in case a deadline passes.
+= Tatkaal | The faster and dearer way to get a passport or train ticket in India.
+= Self-attested copy | A copy that you sign yourself to confirm that it matches the original.
+= Reference number | The number under which an office files your case. Without it you're a stranger.
+
+## pa-drive | licence | The licence to move a ton of metal
+In India you first get a __learner's licence__ after a test on signs and rules. It is valid for six months. After at least thirty days of practice you can take the driving test. The minimum age is 18, and 16 for a small scooter without gears.
+Learn it properly, from someone who isn't afraid of you. The paper is easy. Driving is the most dangerous thing most humans do every day.
+Keep with you: licence, registration, insurance, pollution certificate. The versions in DigiLocker count as originals. Insurance against damage to others is compulsory.
+How well do you read signs? Try the demo.
+~ Third-party insurance protects others from you, not you from others. | It is the cheapest one, and people think they're covered.
+@! Learner's licence, overview | https://www.bankbazaar.com/driving-licence/learning-licence.html
+@ DigiLocker documents, legal status | https://cdn.digilocker.gov.in/assets/img/DL-Rule9A.pdf
+? What if I'm stopped by the police? | Stay calm, engine off, hands visible, show the papers. If there's a fine, ask for an official electronic receipt.
+? What if I caused a small accident? | Stop, look after people, take photos, exchange numbers, call 112 if anyone is hurt. Leaving is a crime.
+? What if I don't want to drive at all? | A very good choice in a city, for your money and for your heart.
+= Learner's licence | A temporary permit to practise driving under supervision.
+= Third-party insurance | Cover for harm that you cause to others, required by law for vehicles.
+
+## pa-keep | vault | The box that saves your family
+One day somebody will need your papers and you won't be able to explain where they are. Make one box, paper or digital, and tell one person.
+Put things into the right place in the demo: carry, lock away, photocopy, or throw out.
+!! Build the box in one afternoon
+1. Originals of birth, education, marriage, property and insurance go in one waterproof folder.
+2. Scan everything. Keep one copy in DigiLocker and one offline, with a password.
+3. Write one page: bank accounts, insurance, loans, rent, who owes whom, where the keys are. No passwords on it.
+4. Name nominees on every account. In India a bank account can have up to four since November 2025.
+5. Use a password manager, and tell one trusted person how to get into it in an emergency.
+6. Look through it on the same day each year.
+~ A nominee receives the money, but isn't always the heir. | The word sounds as if it settled everything. A will does that.
+@! Bank nominees, Press Information Bureau | https://www.pib.gov.in/PressReleasePage.aspx?PRID=2181734
+? What if there is a fire or flood? | The folder is the second thing you take. The first is people.
+? What if I move to another state? | Address in Aadhaar first, then bank, voter roll, licence, insurance, employer. Most of the others accept Aadhaar.
+? What if someone in the family dies? | Ask for at least five copies of the death certificate. Then bank, pension, insurance, electricity, phone, one by one. Don't use their ATM card.
+= Nominee | The person who may collect money from an account or policy after a death.
+= Will | A signed and witnessed paper that says who gets what after a death.
+= Password manager | A program that stores strong, different passwords behind one main password.
